@@ -40,6 +40,10 @@ Future<void> tapText(WidgetTester tester, String text) async {
     await tester.drag(page, const Offset(0, -200));
     await tester.pump();
   }
+  if (finder.evaluate().isEmpty) {
+    final shown = find.byType(Text).evaluate().map((e) => (e.widget as Text).data ?? (e.widget as Text).textSpan?.toPlainText());
+    fail('No "$text" on screen. Texts: ${shown.take(30).join(' | ')}');
+  }
   await tester.ensureVisible(finder.first);
   await tester.pumpAndSettle();
   await tester.tap(finder.first);
@@ -96,10 +100,13 @@ void main() {
       openPriceEditor(homeContext(tester));
       await tester.pumpAndSettle();
       await tapText(tester, t.peBulk);
+      expect(find.text(t.bulkTitle), findsOneWidget);
       await closeTop(tester);
       await tapText(tester, '6×13');
+      expect(find.text(t.sizeTitleEdit('6×13')), findsOneWidget);
       await closeTop(tester);
       await tapText(tester, t.peEditCat);
+      expect(find.text(t.catTitleEdit), findsOneWidget);
       await closeTop(tester);
       await closeTop(tester);
     });
