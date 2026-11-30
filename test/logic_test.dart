@@ -102,7 +102,12 @@ void main() {
       expect(list, 21700);
       expect(book.rateInfo(null, dw, 'nickel', 'regular').rate, list);
 
-      final c = Customer(id: 'c', name: 'C', list: 'regular', disc: Discount(value: '5'));
+      final c = Customer(
+        id: 'c',
+        name: 'C',
+        list: 'regular',
+        disc: Discount(value: '5'),
+      );
       final ri = book.rateInfo(c, dw, 'nickel', 'regular');
       expect(ri.basis, Basis.pct);
       expect(ri.rate, 20600); // 217 − 5% = 206.15, rounded to ₹206
@@ -157,7 +162,8 @@ void main() {
   group('search', () {
     final book = Seed.instance.newBook();
     List<String> sizes(String q, String cat) => catView(book, book.catById(cat)!, parseQuery(q))?.prods.map((x) => x.size).toList() ?? [];
-    List<String> columns(String q, String cat) => catView(book, book.catById(cat)!, parseQuery(q))?.variants.map((v) => v.name).toList() ?? [];
+    List<String> columns(String q, String cat) =>
+        catView(book, book.catById(cat)!, parseQuery(q))?.variants.map((v) => v.name).toList() ?? [];
 
     test('finds sizes however they are typed', () {
       expect(sizes('6x25', 'drywall'), ['6x25']);
@@ -192,9 +198,14 @@ void main() {
     });
 
     test('for a customer, chosen sizes only, in Gujarati', () {
-      final o = ShareOptions(cust: 'cust-ex1', mode: 'pick', offCats: {'chipboard', 'ss', 'selftap'}, offVars: {
-        'drywall': {'nickel', 'antique'},
-      });
+      final o = ShareOptions(
+        cust: 'cust-ex1',
+        mode: 'pick',
+        offCats: {'chipboard', 'ss', 'selftap'},
+        offVars: {
+          'drywall': {'nickel', 'antique'},
+        },
+      );
       o.offSizes.addAll(book.productsOf('drywall').where((x) => x.size != '6x25').map((x) => x.id));
       final msg = buildMessage(book, o, gu).split('\n');
       expect(msg[1], 'Example – Dealer માટે');

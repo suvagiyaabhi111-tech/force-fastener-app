@@ -132,7 +132,10 @@ class _PriceEditorState extends State<PriceEditor> {
   Future<void> _editSize(String? productId) async {
     final catId = _catId;
     if (catId == null) return;
-    await showSheet<void>(context, (_) => _SizeSheet(catId: catId, catName: _cat(catId)?.name ?? '', productId: productId, products: _products));
+    await showSheet<void>(
+      context,
+      (_) => _SizeSheet(catId: catId, catName: _cat(catId)?.name ?? '', productId: productId, products: _products),
+    );
     if (mounted) setState(_refreshBoxes);
   }
 
@@ -168,100 +171,110 @@ class _PriceEditorState extends State<PriceEditor> {
     return StatusBarIcons(
       light: pal.dark,
       child: PopScope(
-      canPop: _allowClose || changes == 0,
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) _askDiscard();
-      },
-      child: Scaffold(
-        backgroundColor: pal.surface,
-        body: SafeArea(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              SheetHead(title: t.peTitle),
-              Expanded(
-                child: ListView(
-                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
-                  children: [
-                    if (lists.length > 1) ...[
-                      Field(
-                        label: t.peList,
-                        child: Seg<String>(
-                          full: true,
-                          options: [for (final l in lists) (l.id, l.name)],
-                          value: _listId,
-                          onChanged: (v) => setState(() => _listId = v),
+        canPop: _allowClose || changes == 0,
+        onPopInvokedWithResult: (didPop, _) {
+          if (!didPop) _askDiscard();
+        },
+        child: Scaffold(
+          backgroundColor: pal.surface,
+          body: SafeArea(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                SheetHead(title: t.peTitle),
+                Expanded(
+                  child: ListView(
+                    padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
+                    children: [
+                      if (lists.length > 1) ...[
+                        Field(
+                          label: t.peList,
+                          child: Seg<String>(
+                            full: true,
+                            options: [for (final l in lists) (l.id, l.name)],
+                            value: _listId,
+                            onChanged: (v) => setState(() => _listId = v),
+                          ),
+                        ),
+                        const SizedBox(height: 14),
+                      ],
+                      SingleChildScrollView(
+                        scrollDirection: Axis.horizontal,
+                        child: Row(
+                          spacing: 8,
+                          children: [
+                            for (final c in _cats)
+                              CatChip(label: shortCat(c.name), selected: c.id == _catId, onTap: () => setState(() => _catId = c.id)),
+                            CatChip(label: t.peNewCat, icon: Icons.add_rounded, selected: false, onTap: () => _editCategory(isNew: true)),
+                          ],
                         ),
                       ),
-                      const SizedBox(height: 14),
-                    ],
-                    SingleChildScrollView(
-                      scrollDirection: Axis.horizontal,
-                      child: Row(
-                        spacing: 8,
-                        children: [
-                          for (final c in _cats) CatChip(label: shortCat(c.name), selected: c.id == _catId, onTap: () => setState(() => _catId = c.id)),
-                          CatChip(label: t.peNewCat, icon: Icons.add_rounded, selected: false, onTap: () => _editCategory(isNew: true)),
-                        ],
-                      ),
-                    ),
-                    if (cat != null) ...[
-                      const SizedBox(height: 14),
-                      Wrap(
-                        spacing: 10,
-                        runSpacing: 10,
-                        children: [
-                          AppButton(label: t.peBulk, small: true, onPressed: _bulk),
-                          AppButton(label: t.peEditCat, icon: Icons.edit_rounded, small: true, onPressed: () => _editCategory(isNew: false)),
-                        ],
-                      ),
-                      const SizedBox(height: 14),
-                      _grid(cat, base.id),
-                      const SizedBox(height: 12),
-                      Text(
-                        _listId == base.id ? t.peHint : '${t.peHint} ${t.peFbHelp(list.name, base.name)}',
-                        style: body(12.5, pal.muted),
-                      ),
-                      const SizedBox(height: 12),
-                      AppButton(label: t.peAddSize, icon: Icons.add_rounded, onPressed: () => _editSize(null)),
-                    ],
-                    const SizedBox(height: 8),
-                    CheckRow(
-                      label: t.peDateToday(fmtDate(DateTime.now(), store.ui.lang)),
-                      value: _setDate,
-                      onChanged: (v) => setState(() => _setDate = v),
-                    ),
-                  ],
-                ),
-              ),
-              DecoratedBox(
-                decoration: BoxDecoration(
-                  color: pal.surface,
-                  border: Border(top: BorderSide(color: pal.lineSoft)),
-                ),
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    spacing: 8,
-                    children: [
-                      Text(changes == 0 ? t.peNoChanges : changeCount(t, changes), style: body(13, pal.muted)),
-                      Row(
-                        spacing: 10,
-                        children: [
-                          Expanded(child: AppButton(label: t.peDiscard, onPressed: () => Navigator.of(context).maybePop())),
-                          Expanded(child: AppButton(label: t.peSave, kind: BtnKind.primary, onPressed: _save)),
-                        ],
+                      if (cat != null) ...[
+                        const SizedBox(height: 14),
+                        Wrap(
+                          spacing: 10,
+                          runSpacing: 10,
+                          children: [
+                            AppButton(label: t.peBulk, small: true, onPressed: _bulk),
+                            AppButton(
+                              label: t.peEditCat,
+                              icon: Icons.edit_rounded,
+                              small: true,
+                              onPressed: () => _editCategory(isNew: false),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 14),
+                        _grid(cat, base.id),
+                        const SizedBox(height: 12),
+                        Text(
+                          _listId == base.id ? t.peHint : '${t.peHint} ${t.peFbHelp(list.name, base.name)}',
+                          style: body(12.5, pal.muted),
+                        ),
+                        const SizedBox(height: 12),
+                        AppButton(label: t.peAddSize, icon: Icons.add_rounded, onPressed: () => _editSize(null)),
+                      ],
+                      const SizedBox(height: 8),
+                      CheckRow(
+                        label: t.peDateToday(fmtDate(DateTime.now(), store.ui.lang)),
+                        value: _setDate,
+                        onChanged: (v) => setState(() => _setDate = v),
                       ),
                     ],
                   ),
                 ),
-              ),
-            ],
+                DecoratedBox(
+                  decoration: BoxDecoration(
+                    color: pal.surface,
+                    border: Border(top: BorderSide(color: pal.lineSoft)),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      spacing: 8,
+                      children: [
+                        Text(changes == 0 ? t.peNoChanges : changeCount(t, changes), style: body(13, pal.muted)),
+                        Row(
+                          spacing: 10,
+                          children: [
+                            Expanded(
+                              child: AppButton(label: t.peDiscard, onPressed: () => Navigator.of(context).maybePop()),
+                            ),
+                            Expanded(
+                              child: AppButton(label: t.peSave, kind: BtnKind.primary, onPressed: _save),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
-    ),
     );
   }
 
@@ -293,15 +306,7 @@ class _PriceEditorState extends State<PriceEditor> {
           SizedBox(width: sizeW, child: headLabel(t.colSize, center: false)),
           SizedBox(width: pcsW, child: headLabel(t.colPcs, center: false)),
           for (final v in cat.variants)
-            Expanded(
-              child: Column(
-                spacing: 4,
-                children: [
-                  VariantMark(v, size: 13),
-                  headLabel(single ? t.colRate : v.name),
-                ],
-              ),
-            ),
+            Expanded(child: Column(spacing: 4, children: [VariantMark(v, size: 13), headLabel(single ? t.colRate : v.name)])),
         ],
       ),
     ];
@@ -320,7 +325,10 @@ class _PriceEditorState extends State<PriceEditor> {
           height: 44,
           child: Material(
             color: const Color(0x00000000),
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(9), side: BorderSide(color: pal.line)),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(9),
+              side: BorderSide(color: pal.line),
+            ),
             clipBehavior: Clip.antiAlias,
             child: InkWell(
               onTap: () => _editSize(p.id),
@@ -509,7 +517,9 @@ class _SizeSheetState extends State<_SizeSheet> {
         spacing: 10,
         children: [
           AppButton(label: t.cancel, onPressed: () => Navigator.of(context).pop()),
-          Expanded(child: AppButton(label: p == null ? t.add : t.done, kind: BtnKind.primary, onPressed: _done)),
+          Expanded(
+            child: AppButton(label: p == null ? t.add : t.done, kind: BtnKind.primary, onPressed: _done),
+          ),
         ],
       ),
       children: [
@@ -646,7 +656,9 @@ class _CategorySheetState extends State<_CategorySheet> {
         spacing: 10,
         children: [
           AppButton(label: t.cancel, onPressed: () => Navigator.of(context).pop()),
-          Expanded(child: AppButton(label: cat == null ? t.add : t.done, kind: BtnKind.primary, onPressed: _done)),
+          Expanded(
+            child: AppButton(label: cat == null ? t.add : t.done, kind: BtnKind.primary, onPressed: _done),
+          ),
         ],
       ),
       children: [

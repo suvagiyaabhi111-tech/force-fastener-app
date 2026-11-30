@@ -53,7 +53,10 @@ Uint8List buildPdf(List<PdfPicture> pages, {String title = ''}) {
     final contentId = 5 + 3 * i;
     final imageId = 6 + 3 * i;
     final pg = pages[i];
-    obj(pageId, '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 $pw $ph] /Resources << /XObject << /Im$i $imageId 0 R >> >> /Contents $contentId 0 R >>');
+    obj(
+      pageId,
+      '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 $pw $ph] /Resources << /XObject << /Im$i $imageId 0 R >> >> /Contents $contentId 0 R >>',
+    );
     final content = 'q $pw 0 0 $ph 0 0 cm /Im$i Do Q';
     obj(contentId, '<< /Length ${content.length} >>\nstream\n$content\nendstream');
     final data = zlib.encode(pg.rgb);

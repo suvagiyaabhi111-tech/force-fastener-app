@@ -109,8 +109,7 @@ List<Widget> customerTags(Book book, Customer c, BuildContext context) {
   final d = parseDisc(c.disc);
   final n = book.specialCount(c);
   return [
-    if (book.lists.length > 1)
-      Tag(book.listById(c.list).name, kind: c.list != book.lists.first.id ? TagKind.blue : TagKind.plain),
+    if (book.lists.length > 1) Tag(book.listById(c.list).name, kind: c.list != book.lists.first.id ? TagKind.blue : TagKind.plain),
     Tag(discLabel(c.disc, t), kind: d == null || d.error ? TagKind.plain : (d.up ? TagKind.up : TagKind.gold)),
     if (n > 0) Tag(spCount(t, n), kind: TagKind.gold),
     if (c.example) Tag(t.example),

@@ -39,17 +39,12 @@ class HomeScreen extends StatelessWidget {
                   child: Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                     child: Row(
-                      children: [
-                        Expanded(child: Text(t.errSave, style: body(13, pal.text))),
-                      ],
+                      children: [Expanded(child: Text(t.errSave, style: body(13, pal.text)))],
                     ),
                   ),
                 ),
               Expanded(
-                child: IndexedStack(
-                  index: index,
-                  children: const [RatesTab(), CustomersTab(), ShareTab(), SettingsTab()],
-                ),
+                child: IndexedStack(index: index, children: const [RatesTab(), CustomersTab(), ShareTab(), SettingsTab()]),
               ),
             ],
           ),

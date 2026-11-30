@@ -159,4 +159,5 @@ List<Product> sortProducts(Iterable<Product> items) {
 String gaugeOf(Product p) => sizeParts(p.size)[0];
 
 /// "Drywall Screw 6×25 Black"; the type is left out when the category has only one.
-String itemName(ProductCategory cat, Product p, Variant v) => '${cat.name} ${fmtSize(p.size)}${cat.variants.length == 1 ? '' : ' ${v.name}'}';
+String itemName(ProductCategory cat, Product p, Variant v) =>
+    '${cat.name} ${fmtSize(p.size)}${cat.variants.length == 1 ? '' : ' ${v.name}'}';

@@ -43,12 +43,7 @@ class SettingsTab extends StatelessWidget {
         CardBox(
           title: t.sLang,
           children: [
-            Seg<String>(
-              full: true,
-              options: const [('en', 'English'), ('gu', 'ગુજરાતી')],
-              value: lang,
-              onChanged: store.setLang,
-            ),
+            Seg<String>(full: true, options: const [('en', 'English'), ('gu', 'ગુજરાતી')], value: lang, onChanged: store.setLang),
           ],
         ),
         const SizedBox(height: 14),
@@ -188,7 +183,12 @@ class SettingsTab extends StatelessWidget {
             ),
             BtnRow(
               children: [
-                AppButton(label: t.backupShare, icon: Icons.share_rounded, kind: BtnKind.primary, onPressed: () => _backup(context, save: false)),
+                AppButton(
+                  label: t.backupShare,
+                  icon: Icons.share_rounded,
+                  kind: BtnKind.primary,
+                  onPressed: () => _backup(context, save: false),
+                ),
                 AppButton(label: t.backupSave, icon: Icons.download_rounded, onPressed: () => _backup(context, save: true)),
               ],
             ),
@@ -281,7 +281,10 @@ class _DateButton extends StatelessWidget {
     final pal = context.pal;
     return Material(
       color: pal.surface,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(11), side: BorderSide(color: pal.line)),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(11),
+        side: BorderSide(color: pal.line),
+      ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: onTap,

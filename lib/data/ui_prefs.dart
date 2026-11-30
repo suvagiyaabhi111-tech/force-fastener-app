@@ -41,7 +41,12 @@ class ShareOptions {
   factory ShareOptions.fromJson(dynamic j, {required String lang}) {
     if (j is! Map) return ShareOptions(lang: lang);
     final off = j['off'] is Map ? j['off'] as Map : const {};
-    Set<String> keys(dynamic m) => m is Map ? {for (final e in m.entries) if (e.value == true) '${e.key}'} : <String>{};
+    Set<String> keys(dynamic m) => m is Map
+        ? {
+            for (final e in m.entries)
+              if (e.value == true) '${e.key}',
+          }
+        : <String>{};
     final vars = <String, Set<String>>{};
     final rawVars = off['vars'];
     if (rawVars is Map) {
@@ -82,15 +87,8 @@ class ShareOptions {
 }
 
 class UiPrefs {
-  UiPrefs({
-    this.lang = 'en',
-    this.tab = 'rates',
-    this.cust,
-    this.list = 'regular',
-    this.cat = 'all',
-    this.updNotice,
-    ShareOptions? share,
-  }) : share = share ?? ShareOptions(lang: lang);
+  UiPrefs({this.lang = 'en', this.tab = 'rates', this.cust, this.list = 'regular', this.cat = 'all', this.updNotice, ShareOptions? share})
+    : share = share ?? ShareOptions(lang: lang);
 
   static const tabs = ['rates', 'customers', 'share', 'settings'];
 

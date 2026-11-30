@@ -91,7 +91,11 @@ class _ToastState extends State<_Toast> with SingleTickerProviderStateMixin {
   Widget build(BuildContext context) {
     final pal = context.pal;
     final pad = MediaQuery.paddingOf(context);
-    final text = Text(widget.message, textAlign: TextAlign.center, style: body(14, Palette.white, weight: FontWeight.w600, height: 1.35));
+    final text = Text(
+      widget.message,
+      textAlign: TextAlign.center,
+      style: body(14, Palette.white, weight: FontWeight.w600, height: 1.35),
+    );
     final box = Material(
       color: widget.error ? pal.danger : const Color(0xFF12233A),
       borderRadius: const BorderRadius.all(Radius.circular(12)),
@@ -158,27 +162,27 @@ class SheetFrame extends StatelessWidget {
       child: SafeArea(
         top: false,
         child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          const _Grab(),
-          SheetHead(title: title, kicker: kicker),
-          Flexible(
-            child: SingleChildScrollView(
-              padding: const EdgeInsets.fromLTRB(16, 16, 16, 20),
-              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, spacing: 16, children: children),
-            ),
-          ),
-          if (footer != null)
-            DecoratedBox(
-              decoration: BoxDecoration(
-                color: pal.surface,
-                border: Border(top: BorderSide(color: pal.lineSoft)),
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            const _Grab(),
+            SheetHead(title: title, kicker: kicker),
+            Flexible(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(16, 16, 16, 20),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, spacing: 16, children: children),
               ),
-              child: Padding(padding: const EdgeInsets.fromLTRB(16, 10, 16, 10), child: footer),
             ),
-        ],
-      ),
+            if (footer != null)
+              DecoratedBox(
+                decoration: BoxDecoration(
+                  color: pal.surface,
+                  border: Border(top: BorderSide(color: pal.lineSoft)),
+                ),
+                child: Padding(padding: const EdgeInsets.fromLTRB(16, 10, 16, 10), child: footer),
+              ),
+          ],
+        ),
       ),
     );
   }
@@ -224,7 +228,12 @@ class SheetHead extends StatelessWidget {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   if (k != null && k.isNotEmpty)
-                    Text(caps(k, context.gu), maxLines: 1, overflow: TextOverflow.ellipsis, style: eyebrow(pal.goldInk, gu: context.gu, size: 10.5)),
+                    Text(
+                      caps(k, context.gu),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: eyebrow(pal.goldInk, gu: context.gu, size: 10.5),
+                    ),
                   Text(title, maxLines: 2, overflow: TextOverflow.ellipsis, style: display(17, FontWeight.w800, pal.text, height: 1.25)),
                 ],
               ),
@@ -262,11 +271,7 @@ Future<bool> confirmBox(BuildContext context, {required String text, required St
                 BtnRow(
                   children: [
                     AppButton(label: cancel ?? ctx.t.cancel, onPressed: () => Navigator.of(ctx).pop(false)),
-                    AppButton(
-                      label: ok,
-                      kind: danger ? BtnKind.danger : BtnKind.primary,
-                      onPressed: () => Navigator.of(ctx).pop(true),
-                    ),
+                    AppButton(label: ok, kind: danger ? BtnKind.danger : BtnKind.primary, onPressed: () => Navigator.of(ctx).pop(true)),
                   ],
                 ),
               ],
@@ -338,7 +343,10 @@ class AppButton extends StatelessWidget {
       opacity: enabled ? 1 : 0.5,
       child: Material(
         color: bg,
-        shape: RoundedRectangleBorder(borderRadius: radius, side: BorderSide(color: border)),
+        shape: RoundedRectangleBorder(
+          borderRadius: radius,
+          side: BorderSide(color: border),
+        ),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: onPressed,
@@ -419,8 +427,7 @@ class Seg<T> extends StatelessWidget {
   Widget build(BuildContext context) {
     final pal = context.pal;
     final buttons = [
-      for (final (v, label) in options)
-        _SegButton(label: label, selected: v == value, compact: compact, onTap: () => onChanged(v)),
+      for (final (v, label) in options) _SegButton(label: label, selected: v == value, compact: compact, onTap: () => onChanged(v)),
     ];
     return Container(
       padding: const EdgeInsets.all(3),
@@ -554,7 +561,12 @@ class ToggleChip extends StatelessWidget {
                   if (on) Text('✓', style: body(13, pal.accent, weight: FontWeight.w800, height: 1.1)),
                   ?leading,
                   Flexible(
-                    child: Text(label, maxLines: 1, overflow: TextOverflow.ellipsis, style: body(13, on ? pal.text : pal.muted, weight: FontWeight.w600, height: 1.1)),
+                    child: Text(
+                      label,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: body(13, on ? pal.text : pal.muted, weight: FontWeight.w600, height: 1.1),
+                    ),
                   ),
                 ],
               ),
@@ -590,7 +602,12 @@ class Tag extends StatelessWidget {
         border: Border.all(color: border),
         borderRadius: BorderRadius.circular(999),
       ),
-      child: Text(label, maxLines: 1, overflow: TextOverflow.ellipsis, style: body(11.5, fg, weight: FontWeight.w600, height: 1.1)),
+      child: Text(
+        label,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: body(11.5, fg, weight: FontWeight.w600, height: 1.1),
+      ),
     );
   }
 }
@@ -647,10 +664,7 @@ class ListBox extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          for (var i = 0; i < children.length; i++) ...[
-            if (i > 0) Divider(height: 1, thickness: 1, color: pal.lineSoft),
-            children[i],
-          ],
+          for (var i = 0; i < children.length; i++) ...[if (i > 0) Divider(height: 1, thickness: 1, color: pal.lineSoft), children[i]],
         ],
       ),
     );
@@ -923,7 +937,9 @@ class AppInput extends StatelessWidget {
         fillColor: dirty ? pal.dirty : pal.surface,
         prefixText: money ? '₹ ' : null,
         prefixStyle: body(16, pal.muted, weight: FontWeight.w600),
-        contentPadding: numeric ? const EdgeInsets.symmetric(horizontal: 4, vertical: 12) : const EdgeInsets.symmetric(horizontal: 12, vertical: 13),
+        contentPadding: numeric
+            ? const EdgeInsets.symmetric(horizontal: 4, vertical: 12)
+            : const EdgeInsets.symmetric(horizontal: 12, vertical: 13),
         border: border(idle),
         enabledBorder: border(idle),
         focusedBorder: border(bad ? pal.danger : pal.accent, 2),
@@ -1110,7 +1126,11 @@ class AppDropdown extends StatelessWidget {
       style: body(16, pal.text, height: 1.3),
       dropdownColor: pal.surface,
       items: [
-        for (final (v, label) in items) DropdownMenuItem(value: v, child: Text(label, maxLines: 1, overflow: TextOverflow.ellipsis)),
+        for (final (v, label) in items)
+          DropdownMenuItem(
+            value: v,
+            child: Text(label, maxLines: 1, overflow: TextOverflow.ellipsis),
+          ),
       ],
       onChanged: (v) {
         if (v != null) onChanged(v);

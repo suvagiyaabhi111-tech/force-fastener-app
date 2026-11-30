@@ -56,7 +56,9 @@ class _PickerState extends State<_Picker> {
       );
     }
 
-    final recent = q.isEmpty ? (all.where((c) => c.lastUsed > 0).toList()..sort((a, b) => b.lastUsed.compareTo(a.lastUsed))).take(4).toList() : <Customer>[];
+    final recent = q.isEmpty
+        ? (all.where((c) => c.lastUsed > 0).toList()..sort((a, b) => b.lastUsed.compareTo(a.lastUsed))).take(4).toList()
+        : <Customer>[];
     final rows = all.where(matches).toList();
 
     return SheetFrame(
@@ -68,9 +70,7 @@ class _PickerState extends State<_Picker> {
           children: [
             if (q.isEmpty)
               ListBox(
-                children: [
-                  ListRow(name: t.listPriceName, sub: t.useListPrice, current: widget.current == null, onTap: () => _pick(null)),
-                ],
+                children: [ListRow(name: t.listPriceName, sub: t.useListPrice, current: widget.current == null, onTap: () => _pick(null))],
               ),
             if (recent.isNotEmpty && all.length > 5) ...[
               SectionLabel(t.recent),

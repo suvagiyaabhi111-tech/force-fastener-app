@@ -23,9 +23,7 @@ class Seed {
   factory Seed.load() {
     final j = jsonDecode(seedJson.replaceAll('\n', '')) as Map<String, dynamic>;
     final u = j['update'];
-    final update = u is Map
-        ? PriceUpdate(id: '${u['id']}', date: '${u['date']}', cats: [for (final c in u['cats'] as List) '$c'])
-        : null;
+    final update = u is Map ? PriceUpdate(id: '${u['id']}', date: '${u['date']}', cats: [for (final c in u['cats'] as List) '$c']) : null;
     return Seed._('${j['date']}', update, j);
   }
 
@@ -37,20 +35,19 @@ class Seed {
   final Map<String, dynamic> _json;
 
   /// Fresh copies, so the app can change them.
-  List<ProductCategory> get cats => [
-    for (final c in _json['cats'] as List) ProductCategory.fromJson(Map<String, dynamic>.from(c as Map)),
-  ];
+  List<ProductCategory> get cats => [for (final c in _json['cats'] as List) ProductCategory.fromJson(Map<String, dynamic>.from(c as Map))];
 
-  List<Product> get products => [
-    for (final p in _json['products'] as List) Product.fromJson(Map<String, dynamic>.from(p as Map)),
-  ];
+  List<Product> get products => [for (final p in _json['products'] as List) Product.fromJson(Map<String, dynamic>.from(p as Map))];
 
   /// The data of a new phone: all prices, two lists and three example customers.
   Book newBook() {
     final cats = this.cats;
     return Book(
       settings: Settings(listDate: date),
-      lists: [PriceList(id: 'regular', name: 'Regular'), PriceList(id: 'bill', name: 'Bill')],
+      lists: [
+        PriceList(id: 'regular', name: 'Regular'),
+        PriceList(id: 'bill', name: 'Bill'),
+      ],
       cats: cats,
       products: products,
       seeded: [for (final c in cats) c.id],
@@ -66,8 +63,20 @@ class Seed {
           },
           example: true,
         ),
-        Customer(id: 'cust-ex2', name: 'Example – Bill customer', list: 'bill', disc: Discount(type: 'amt', value: '5'), example: true),
-        Customer(id: 'cust-ex3', name: 'Example – Retail +10%', list: 'regular', disc: Discount(type: 'pct', value: '10', up: true), example: true),
+        Customer(
+          id: 'cust-ex2',
+          name: 'Example – Bill customer',
+          list: 'bill',
+          disc: Discount(type: 'amt', value: '5'),
+          example: true,
+        ),
+        Customer(
+          id: 'cust-ex3',
+          name: 'Example – Retail +10%',
+          list: 'regular',
+          disc: Discount(type: 'pct', value: '10', up: true),
+          example: true,
+        ),
       ],
     );
   }

@@ -45,8 +45,7 @@ class _RatesTabState extends State<RatesTab> {
     }
     final list = book.listById(ui.list);
     final hasSpecial =
-        c != null &&
-        views.any((v) => v.prods.any((p) => v.variants.any((vv) => book.specialOf(c, p.id, vv.id, ui.list) != null)));
+        c != null && views.any((v) => v.prods.any((p) => v.variants.any((vv) => book.specialOf(c, p.id, vv.id, ui.list) != null)));
     final update = Seed.instance.update;
 
     return Column(
@@ -56,12 +55,7 @@ class _RatesTabState extends State<RatesTab> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
             children: [
-              SearchBox(
-                controller: _search,
-                hint: t.searchPh,
-                clearLabel: t.searchClear,
-                onChanged: (_) => setState(() {}),
-              ),
+              SearchBox(controller: _search, hint: t.searchPh, clearLabel: t.searchClear, onChanged: (_) => setState(() {})),
               if (book.cats.length >= 2) ...[
                 const SizedBox(height: 12),
                 SingleChildScrollView(
@@ -93,17 +87,10 @@ class _RatesTabState extends State<RatesTab> {
               else if (views.isEmpty)
                 EmptyBox(
                   text: t.noMatch(_search.text),
-                  button: AppButton(
-                    label: t.searchClear,
-                    small: true,
-                    onPressed: () => setState(_search.clear),
-                  ),
+                  button: AppButton(label: t.searchClear, small: true, onPressed: () => setState(_search.clear)),
                 )
               else
-                for (final v in views) ...[
-                  RatePlate(view: v, customer: c, listId: ui.list),
-                  const SizedBox(height: 14),
-                ],
+                for (final v in views) ...[RatePlate(view: v, customer: c, listId: ui.list), const SizedBox(height: 14)],
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 2),
                 child: Column(
@@ -278,9 +265,7 @@ class RatePlate extends StatelessWidget {
         z = 0;
       }
       lastGauge = g;
-      rows.add(
-        _RateRow(product: p, view: view, customer: customer, listId: listId, zebra: z.isOdd, sizeW: sizeW, pcsW: pcsW, book: book),
-      );
+      rows.add(_RateRow(product: p, view: view, customer: customer, listId: listId, zebra: z.isOdd, sizeW: sizeW, pcsW: pcsW, book: book));
       z++;
     }
 
@@ -421,7 +406,10 @@ class _RateRow extends StatelessWidget {
                 child: Text(p.pcs == null ? '' : '${p.pcs}', maxLines: 1, style: display(12.5, FontWeight.w500, pal.muted, height: 1)),
               ),
             ),
-            for (final v in view.variants) Expanded(child: _RateCell(product: p, cat: view.cat, variant: v, customer: customer, listId: listId, book: book)),
+            for (final v in view.variants)
+              Expanded(
+                child: _RateCell(product: p, cat: view.cat, variant: v, customer: customer, listId: listId, book: book),
+              ),
           ],
         ),
       ),

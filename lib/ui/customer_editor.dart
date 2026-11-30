@@ -152,115 +152,115 @@ class _CustomerEditorState extends State<CustomerEditor> {
     return StatusBarIcons(
       light: pal.dark,
       child: PopScope(
-      canPop: _allowClose || !_dirty,
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) _askDiscard();
-      },
-      child: Scaffold(
-        backgroundColor: pal.surface,
-        body: SafeArea(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              SheetHead(title: title),
-              Expanded(
-                child: ListView(
-                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
-                  children: [
-                    Field(
-                      label: t.fName,
-                      error: _nameErr ? t.nameNeeded : null,
-                      child: AppInput(
-                        controller: _name,
-                        hint: t.fNamePh,
-                        autofocus: !_existing,
-                        bad: _nameErr,
-                        onChanged: (v) => setState(() {
-                          _d.name = v;
-                          if (v.trim().isNotEmpty) _nameErr = false;
-                        }),
-                      ),
-                    ),
-                    const SizedBox(height: 16),
-                    Grid2(
-                      children: [
-                        Field(
-                          label: t.fPhone,
-                          child: AppInput(
-                            controller: _phone,
-                            hint: t.fPhonePh,
-                            keyboardType: TextInputType.phone,
-                            onChanged: (v) => setState(() => _d.phone = v),
-                          ),
-                        ),
-                        Field(
-                          label: t.fNote,
-                          child: AppInput(controller: _note, hint: t.fNotePh, onChanged: (v) => setState(() => _d.note = v)),
-                        ),
-                      ],
-                    ),
-                    if (book.lists.length > 1) ...[
-                      const SizedBox(height: 16),
+        canPop: _allowClose || !_dirty,
+        onPopInvokedWithResult: (didPop, _) {
+          if (!didPop) _askDiscard();
+        },
+        child: Scaffold(
+          backgroundColor: pal.surface,
+          body: SafeArea(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                SheetHead(title: title),
+                Expanded(
+                  child: ListView(
+                    padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
+                    children: [
                       Field(
-                        label: t.fList,
-                        child: Seg<String>(
-                          full: true,
-                          options: [for (final l in book.lists) (l.id, l.name)],
-                          value: _d.list,
+                        label: t.fName,
+                        error: _nameErr ? t.nameNeeded : null,
+                        child: AppInput(
+                          controller: _name,
+                          hint: t.fNamePh,
+                          autofocus: !_existing,
+                          bad: _nameErr,
                           onChanged: (v) => setState(() {
-                            _d.list = v;
-                            _spList = v;
+                            _d.name = v;
+                            if (v.trim().isNotEmpty) _nameErr = false;
                           }),
                         ),
                       ),
-                    ],
-                    const SizedBox(height: 16),
-                    _discountBlock(),
-                    const SizedBox(height: 16),
-                    _specialBlock(book),
-                    if (_existing) ...[
                       const SizedBox(height: 16),
-                      BtnRow(
+                      Grid2(
                         children: [
-                          AppButton(label: t.seeRates, onPressed: () => _goTo(rates: true)),
-                          AppButton(label: t.makeList, icon: Icons.description_outlined, onPressed: () => _goTo(rates: false)),
+                          Field(
+                            label: t.fPhone,
+                            child: AppInput(
+                              controller: _phone,
+                              hint: t.fPhonePh,
+                              keyboardType: TextInputType.phone,
+                              onChanged: (v) => setState(() => _d.phone = v),
+                            ),
+                          ),
+                          Field(
+                            label: t.fNote,
+                            child: AppInput(controller: _note, hint: t.fNotePh, onChanged: (v) => setState(() => _d.note = v)),
+                          ),
                         ],
                       ),
-                      const SizedBox(height: 12),
-                      AppButton(label: t.deleteCustomer, icon: Icons.delete_outline_rounded, kind: BtnKind.danger, onPressed: _delete),
-                    ],
-                  ],
-                ),
-              ),
-              DecoratedBox(
-                decoration: BoxDecoration(
-                  color: pal.surface,
-                  border: Border(top: BorderSide(color: pal.lineSoft)),
-                ),
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
-                  child: Row(
-                    spacing: 10,
-                    children: [
-                      AppButton(label: t.cancel, onPressed: () => Navigator.of(context).maybePop()),
-                      Expanded(
-                        child: AppButton(
-                          label: t.save,
-                          kind: BtnKind.primary,
-                          onPressed: () {
-                            if (_save()) _close(t.tCustSaved);
-                          },
+                      if (book.lists.length > 1) ...[
+                        const SizedBox(height: 16),
+                        Field(
+                          label: t.fList,
+                          child: Seg<String>(
+                            full: true,
+                            options: [for (final l in book.lists) (l.id, l.name)],
+                            value: _d.list,
+                            onChanged: (v) => setState(() {
+                              _d.list = v;
+                              _spList = v;
+                            }),
+                          ),
                         ),
-                      ),
+                      ],
+                      const SizedBox(height: 16),
+                      _discountBlock(),
+                      const SizedBox(height: 16),
+                      _specialBlock(book),
+                      if (_existing) ...[
+                        const SizedBox(height: 16),
+                        BtnRow(
+                          children: [
+                            AppButton(label: t.seeRates, onPressed: () => _goTo(rates: true)),
+                            AppButton(label: t.makeList, icon: Icons.description_outlined, onPressed: () => _goTo(rates: false)),
+                          ],
+                        ),
+                        const SizedBox(height: 12),
+                        AppButton(label: t.deleteCustomer, icon: Icons.delete_outline_rounded, kind: BtnKind.danger, onPressed: _delete),
+                      ],
                     ],
                   ),
                 ),
-              ),
-            ],
+                DecoratedBox(
+                  decoration: BoxDecoration(
+                    color: pal.surface,
+                    border: Border(top: BorderSide(color: pal.lineSoft)),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
+                    child: Row(
+                      spacing: 10,
+                      children: [
+                        AppButton(label: t.cancel, onPressed: () => Navigator.of(context).maybePop()),
+                        Expanded(
+                          child: AppButton(
+                            label: t.save,
+                            kind: BtnKind.primary,
+                            onPressed: () {
+                              if (_save()) _close(t.tCustSaved);
+                            },
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
-    ),
     );
   }
 

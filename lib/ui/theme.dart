@@ -132,13 +132,8 @@ TextStyle display(double size, FontWeight weight, Color color, {double spacing =
 );
 
 /// The phone's own font, for ordinary text.
-TextStyle body(double size, Color color, {FontWeight weight = FontWeight.w400, double height = 1.4}) => TextStyle(
-  fontFamilyFallback: const ['NotoSansGujarati'],
-  fontSize: size,
-  fontWeight: weight,
-  color: color,
-  height: height,
-);
+TextStyle body(double size, Color color, {FontWeight weight = FontWeight.w400, double height = 1.4}) =>
+    TextStyle(fontFamilyFallback: const ['NotoSansGujarati'], fontSize: size, fontWeight: weight, color: color, height: height);
 
 /// Small capital labels ("RATES FOR"). Gujarati has no capitals, so it gets no spacing and a bigger size instead.
 TextStyle eyebrow(Color color, {required bool gu, double size = 11, double spacing = 1.5}) =>

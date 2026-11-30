@@ -179,10 +179,7 @@ class _RateSheetState extends State<_RateSheet> {
                 spacing: 10,
                 crossAxisAlignment: WrapCrossAlignment.end,
                 children: [
-                  Text(
-                    fmtRs(rate),
-                    style: display(42, FontWeight.w800, ri.basis == Basis.special ? pal.goldInk : pal.text, height: 1.1),
-                  ),
+                  Text(fmtRs(rate), style: display(42, FontWeight.w800, ri.basis == Basis.special ? pal.goldInk : pal.text, height: 1.1)),
                   Padding(
                     padding: const EdgeInsets.only(bottom: 6),
                     child: Text(t.ratePerBox, style: body(14, pal.muted, weight: FontWeight.w600, height: 1.2)),
@@ -198,8 +195,7 @@ class _RateSheetState extends State<_RateSheet> {
                   if (p.pcs != null) Text(t.pcsPerBox('${p.pcs}'), style: body(13, pal.muted)),
                   if (kg != null) Text(t.kgPerBox(fmtKg(kg)), style: body(13, pal.muted)),
                   if (perKg != null) Text(t.perKg(fmtRs(perKg)), style: body(13, pal.muted)),
-                  if (gst != null)
-                    Text(t.withGst(fmtDec(list.gst), fmtRs(gst)), style: body(13, pal.text, weight: FontWeight.w700)),
+                  if (gst != null) Text(t.withGst(fmtDec(list.gst), fmtRs(gst)), style: body(13, pal.text, weight: FontWeight.w700)),
                 ],
               ),
             ],
@@ -323,10 +319,7 @@ class _EveryRow extends StatelessWidget {
       sub: '${custSummary(book, customer, t)}$list',
       current: current,
       onTap: onTap,
-      trailing: Text(
-        fmtRs(ri.rate),
-        style: display(17, FontWeight.w800, ri.basis == Basis.special ? pal.goldInk : pal.text, height: 1),
-      ),
+      trailing: Text(fmtRs(ri.rate), style: display(17, FontWeight.w800, ri.basis == Basis.special ? pal.goldInk : pal.text, height: 1)),
     );
   }
 }

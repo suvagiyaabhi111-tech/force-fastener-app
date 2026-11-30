@@ -33,11 +33,7 @@ String custSummary(Book book, Customer c, L10n t) {
 String rateMessage(Book book, Customer? c, Product p, ProductCategory cat, Variant v, String listId, L10n t) {
   final ri = book.rateInfo(c, p, v.id, listId);
   final list = book.listById(listId);
-  final lines = [
-    book.settings.bizName,
-    itemName(cat, p, v),
-    t.msgPerBox(fmtRs(ri.rate), p.pcs == null ? '—' : '${p.pcs}'),
-  ];
+  final lines = [book.settings.bizName, itemName(cat, p, v), t.msgPerBox(fmtRs(ri.rate), p.pcs == null ? '—' : '${p.pcs}')];
   if (list.gst != 0) lines.add(t.msgGst(fmtDec(list.gst)));
   lines.add(t.msgAsOf(fmtIsoDate(book.settings.listDate, t.localeName, long: false)));
   return lines.join('\n');
@@ -96,9 +92,5 @@ String fileBase(Book book, ShareOptions o) {
   if (cust != null && o.showName) parts.add(cust.name);
   if (book.lists.length > 1 && o.list != book.lists.first.id) parts.add(book.listById(o.list).name);
   parts.add(book.settings.listDate.isEmpty ? isoDate(DateTime.now()) : book.settings.listDate);
-  return parts
-      .join(' ')
-      .replaceAll(RegExp(r'[^\w઀-૿-]+'), '-')
-      .replaceAll(RegExp('-+'), '-')
-      .replaceAll(RegExp(r'^-|-$'), '');
+  return parts.join(' ').replaceAll(RegExp(r'[^\w઀-૿-]+'), '-').replaceAll(RegExp('-+'), '-').replaceAll(RegExp(r'^-|-$'), '');
 }

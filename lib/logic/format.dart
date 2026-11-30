@@ -171,7 +171,8 @@ DateTime? parseIsoDate(String text) {
 }
 
 /// A date as "2026-12-01".
-String isoDate(DateTime d) => '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+String isoDate(DateTime d) =>
+    '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
 
 /// "1 Dec 2026" (short) or "1 December 2026" (long); Gujarati always "1 ડિસેમ્બર, 2026".
 String fmtDate(DateTime d, String lang, {bool long = false}) {

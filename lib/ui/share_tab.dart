@@ -109,11 +109,7 @@ class _ShareTabState extends State<ShareTab> {
             kind: BtnKind.primary,
             onPressed: nothing || _busy ? null : () => _deliver(save: false),
           ),
-          AppButton(
-            label: t.saveFile,
-            icon: Icons.download_rounded,
-            onPressed: nothing || _busy ? null : () => _deliver(save: true),
-          ),
+          AppButton(label: t.saveFile, icon: Icons.download_rounded, onPressed: nothing || _busy ? null : () => _deliver(save: true)),
         ],
       );
     }
@@ -210,7 +206,10 @@ class _PickButton extends StatelessWidget {
     final pal = context.pal;
     return Material(
       color: pal.surface,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(11), side: BorderSide(color: pal.line)),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(11),
+        side: BorderSide(color: pal.line),
+      ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: onTap,
@@ -224,7 +223,12 @@ class _PickButton extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(name, maxLines: 1, overflow: TextOverflow.ellipsis, style: display(17, FontWeight.w800, none ? pal.muted : pal.text, height: 1.3)),
+                    Text(
+                      name,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: display(17, FontWeight.w800, none ? pal.muted : pal.text, height: 1.3),
+                    ),
                     Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: body(12.5, pal.muted, height: 1.3)),
                   ],
                 ),
@@ -289,7 +293,12 @@ class _PickCategory extends StatelessWidget {
                   runSpacing: 8,
                   children: [
                     for (final v in cat.variants)
-                      ToggleChip(label: v.name, on: !vOff.contains(v.id), leading: VariantMark(v, size: 14), onTap: () => toggleVariant(v.id)),
+                      ToggleChip(
+                        label: v.name,
+                        on: !vOff.contains(v.id),
+                        leading: VariantMark(v, size: 14),
+                        onTap: () => toggleVariant(v.id),
+                      ),
                   ],
                 ),
               ),

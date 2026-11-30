@@ -61,7 +61,9 @@ String? headKey(Variant v) {
 void paintSwatch(Canvas canvas, Variant v, Offset c, double r, {Color ring = const Color(0x4D000000)}) {
   final stops = swatchStops[swatchKey(v)]!;
   final paint = Paint()
-    ..shader = ui.Gradient.linear(c - Offset(r, r), c + Offset(r, r), stops, [for (var i = 0; i < stops.length; i++) i / (stops.length - 1)]);
+    ..shader = ui.Gradient.linear(c - Offset(r, r), c + Offset(r, r), stops, [
+      for (var i = 0; i < stops.length; i++) i / (stops.length - 1),
+    ]);
   canvas.drawCircle(c, r, paint);
   canvas.drawCircle(
     c,
@@ -248,7 +250,15 @@ class PriceListDoc {
       pen.text('FASTENER', tx + fw, 170, 64, FontWeight.w600, PageColors.navy, spacing: 1);
       pen.text('STRENGTH IN EVERY TURN', tx + 3, 220, 22, FontWeight.w600, PageColors.goldInk, spacing: 6);
       pen.text(t.plPriceList, pageW - m, 146, gu ? 50 : 44, FontWeight.w800, PageColors.navy, spacing: gu ? 0 : 5, align: TextAlign.right);
-      pen.text(fmtIsoDate(book.settings.listDate, _lang, long: true), pageW - m, 196, 27, FontWeight.w600, PageColors.muted, align: TextAlign.right);
+      pen.text(
+        fmtIsoDate(book.settings.listDate, _lang, long: true),
+        pageW - m,
+        196,
+        27,
+        FontWeight.w600,
+        PageColors.muted,
+        align: TextAlign.right,
+      );
       if (book.lists.length > 1 && list.id != book.lists.first.id) {
         final label = t.plListRates(list.name).toUpperCase();
         final lw = _Pen.width(label, 22, FontWeight.w700, spacing: 2) + 36;
@@ -259,11 +269,12 @@ class PriceListDoc {
         pen.text(label, pageW - m - 18, 244, 22, FontWeight.w700, PageColors.white, spacing: 2, align: TextAlign.right);
       }
       final goldPaint = Paint()
-        ..shader = ui.Gradient.linear(const Offset(m, 0), const Offset(pageW - m, 0), const [
-          PageColors.gold,
-          PageColors.goldLight,
-          PageColors.gold,
-        ], const [0, 0.5, 1]);
+        ..shader = ui.Gradient.linear(
+          const Offset(m, 0),
+          const Offset(pageW - m, 0),
+          const [PageColors.gold, PageColors.goldLight, PageColors.gold],
+          const [0, 0.5, 1],
+        );
       canvas.drawRect(const Rect.fromLTWH(m, 290, pageW - 2 * m, 5), goldPaint);
       canvas.drawRRect(
         RRect.fromRectAndRadius(const Rect.fromLTWH(m, 322, pageW - 2 * m, 128), const Radius.circular(18)),
@@ -352,7 +363,16 @@ class PriceListDoc {
       lsT = fsT > 24 ? 3 : 2;
     }
     final titleY = y + tm.title / 2 + 1;
-    pen.text(_Pen.fit(title, roomT, fsT, FontWeight.w800, spacing: lsT), x + 28, titleY, fsT, FontWeight.w800, PageColors.white, spacing: lsT, middle: true);
+    pen.text(
+      _Pen.fit(title, roomT, fsT, FontWeight.w800, spacing: lsT),
+      x + 28,
+      titleY,
+      fsT,
+      FontWeight.w800,
+      PageColors.white,
+      spacing: lsT,
+      middle: true,
+    );
     if (unit.isNotEmpty) pen.text(unit, x + w - 26, titleY, 20, FontWeight.w700, PageColors.gold, align: TextAlign.right, middle: true);
 
     // Column headings.

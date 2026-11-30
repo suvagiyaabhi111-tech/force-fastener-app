@@ -41,11 +41,8 @@ class ProductCategory {
   String name;
   List<Variant> variants;
 
-  factory ProductCategory.fromJson(Map<String, dynamic> j) => ProductCategory(
-    id: _str(j['id']),
-    name: _str(j['name']),
-    variants: _list(j['variants']).map(Variant.fromJson).toList(),
-  );
+  factory ProductCategory.fromJson(Map<String, dynamic> j) =>
+      ProductCategory(id: _str(j['id']), name: _str(j['name']), variants: _list(j['variants']).map(Variant.fromJson).toList());
 
   Map<String, dynamic> toJson() => {'id': id, 'name': name, 'variants': variants.map((v) => v.toJson()).toList()};
 
@@ -84,7 +81,14 @@ class Product {
     price: _moneyTable(j['price']),
   );
 
-  Map<String, dynamic> toJson() => {'id': id, 'cat': cat, 'size': size, 'pcs': pcs, 'kg': kg == null ? null : _num(kg!), 'price': _moneyTableJson(price)};
+  Map<String, dynamic> toJson() => {
+    'id': id,
+    'cat': cat,
+    'size': size,
+    'pcs': pcs,
+    'kg': kg == null ? null : _num(kg!),
+    'price': _moneyTableJson(price),
+  };
 }
 
 /// How a customer's rate differs from the list price.
