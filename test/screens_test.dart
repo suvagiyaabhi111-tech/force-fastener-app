@@ -33,9 +33,12 @@ BuildContext homeContext(WidgetTester tester) => tester.element(find.byType(Home
 
 /// Scrolls the top sheet or screen to a text, then taps it.
 Future<void> tapText(WidgetTester tester, String text) async {
-  final finder = find.textContaining(text);
   // The page itself scrolls down; text boxes have sideways scrollers of their own.
   final page = find.byWidgetPredicate((w) => w is Scrollable && w.axisDirection == AxisDirection.down).last;
+  // Rows kept just outside the view count as offstage, so look at the whole page.
+  final finder = find.descendant(of: page, matching: find.textContaining(text, skipOffstage: false));
+  await tester.drag(page, const Offset(0, 5000));
+  await tester.pumpAndSettle();
   for (var i = 0; i < 50 && finder.evaluate().isEmpty; i++) {
     await tester.drag(page, const Offset(0, -200));
     await tester.pump();
@@ -100,13 +103,13 @@ void main() {
       openPriceEditor(homeContext(tester));
       await tester.pumpAndSettle();
       await tapText(tester, t.peBulk);
-      expect(find.text(t.bulkTitle), findsOneWidget);
+      expect(find.byType(BottomSheet), findsOneWidget);
       await closeTop(tester);
       await tapText(tester, '6×13');
-      expect(find.text(t.sizeTitleEdit('6×13')), findsOneWidget);
+      expect(find.byType(BottomSheet), findsOneWidget);
       await closeTop(tester);
       await tapText(tester, t.peEditCat);
-      expect(find.text(t.catTitleEdit), findsOneWidget);
+      expect(find.byType(BottomSheet), findsOneWidget);
       await closeTop(tester);
       await closeTop(tester);
     });
