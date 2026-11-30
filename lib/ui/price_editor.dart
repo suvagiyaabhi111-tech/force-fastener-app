@@ -64,12 +64,6 @@ class _PriceEditorState extends State<PriceEditor> {
     return null;
   }
 
-  Product? _product(String id, List<Product> from) {
-    for (final p in from) {
-      if (p.id == id) return p;
-    }
-    return null;
-  }
 
   /// Boxes are made again from the draft after sizes, types or many prices change.
   void _refreshBoxes() {
