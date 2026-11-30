@@ -33,9 +33,11 @@ BuildContext homeContext(WidgetTester tester) => tester.element(find.byType(Home
 
 /// Scrolls the top sheet or screen to a text, then taps it.
 Future<void> tapText(WidgetTester tester, String text) async {
-  final finder = find.textContaining(text);
-  await tester.scrollUntilVisible(finder, 200, scrollable: find.byType(Scrollable).last);
-  await tester.tap(finder.first);
+  final finder = find.textContaining(text).first;
+  // The page itself scrolls down; text boxes have sideways scrollers of their own.
+  final page = find.byWidgetPredicate((w) => w is Scrollable && w.axisDirection == AxisDirection.down).last;
+  await tester.scrollUntilVisible(finder, 200, scrollable: page);
+  await tester.tap(finder);
   await tester.pumpAndSettle();
 }
 
@@ -100,7 +102,6 @@ void main() {
 
   testWidgets('picking a customer shows their rates, special rates in gold', (tester) async {
     final semantics = tester.ensureSemantics();
-    addTearDown(semantics.dispose);
     final (store, _) = await pumpApp(tester, textScale: 1);
     await tester.tap(find.text('List price'));
     await tester.pumpAndSettle();
@@ -109,11 +110,11 @@ void main() {
     expect(store.ui.cust, 'cust-ex1');
     expect(find.bySemanticsLabel('Drywall Screw 6×25 Black: ₹190'), findsOneWidget);
     expect(find.bySemanticsLabel('Drywall Screw 6×25 Nickel: ₹206'), findsOneWidget);
+    semantics.dispose();
   });
 
   testWidgets('a special rate is saved from the rate sheet', (tester) async {
     final semantics = tester.ensureSemantics();
-    addTearDown(semantics.dispose);
     final (store, device) = await pumpApp(tester, textScale: 1);
     store.pickRatesCustomer('cust-ex3');
     await tester.pumpAndSettle();
@@ -127,6 +128,7 @@ void main() {
     await tester.tap(find.descendant(of: sheet, matching: find.textContaining('WhatsApp')));
     await tester.pumpAndSettle();
     expect(device.urls.single, startsWith('https://wa.me/?text=Force%20Fastener'));
+    semantics.dispose();
   });
 
   testWidgets('a new customer with a discount', (tester) async {

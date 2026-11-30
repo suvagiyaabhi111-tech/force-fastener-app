@@ -147,6 +147,7 @@ class _LangToggle extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
                 child: Center(
                   widthFactor: 1,
+                  heightFactor: 1,
                   child: ExcludeSemantics(
                     child: Text(
                       label,

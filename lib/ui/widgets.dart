@@ -473,6 +473,7 @@ class _SegButton extends StatelessWidget {
               padding: EdgeInsets.symmetric(horizontal: compact ? 10 : 12, vertical: 7),
               child: Center(
                 widthFactor: 1,
+                heightFactor: 1,
                 child: Text(
                   label,
                   maxLines: 1,

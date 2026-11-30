@@ -187,7 +187,8 @@ class _CustomerStrip extends StatelessWidget {
               ),
             ),
             if (book.lists.length > 1)
-              Flexible(
+              ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: MediaQuery.sizeOf(context).width * 0.45),
                 child: FittedBox(
                   fit: BoxFit.scaleDown,
                   alignment: Alignment.centerRight,
