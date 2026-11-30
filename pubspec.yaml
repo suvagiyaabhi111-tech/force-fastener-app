@@ -1,0 +1,53 @@
+name: force_fastener
+description: "Force Fastener Rate Book: screw prices, customer rates and price lists."
+publish_to: 'none'
+
+# version: name+code. CI overrides the code with the run number for test builds.
+# Keep the name the same as appVersion in lib/app.dart.
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    # Montserrat: headings, sizes and rates, like the old app (SIL Open Font License, see assets/fonts).
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Montserrat-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Montserrat-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Montserrat-ExtraBold.ttf
+          weight: 800
+    # Noto Sans Gujarati: Gujarati letters wherever the main font has none (SIL Open Font License).
+    - family: NotoSansGujarati
+      fonts:
+        - asset: assets/fonts/NotoSansGujarati-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSansGujarati-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/NotoSansGujarati-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/NotoSansGujarati-ExtraBold.ttf
+          weight: 800

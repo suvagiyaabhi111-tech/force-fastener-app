@@ -1,0 +1,275 @@
+# Force Fastener texts. One per line: key<TAB>English<TAB>Gujarati. Keep {words} in braces the same in both. Run: python3 tool/gen_l10n.py
+# General
+tabRates	Rates	ભાવ
+tabCustomers	Customers	ગ્રાહકો
+tabShare	Price list	ભાવ પત્રક
+tabSettings	Settings	સેટિંગ્સ
+updBanner	Prices are updated from your new price list ({d}): {cats}.	તમારા નવા ભાવ પત્રક ({d}) મુજબ ભાવ અપડેટ થઈ ગયા છે: {cats}.
+ok	OK	બરાબર
+close	Close	બંધ કરો
+save	Save	સાચવો
+cancel	Cancel	રદ કરો
+delete	Delete	કાઢી નાખો
+remove	Remove	હટાવો
+add	Add	ઉમેરો
+update	Update	બદલો
+done	Done	થઈ ગયું
+apply	Apply	લાગુ કરો
+all	All	બધા
+# Rates screen
+ratesFor	Rates for	ગ્રાહક
+listPriceName	List price	લિસ્ટ ભાવ
+listPriceSub	Tap to pick a customer	ગ્રાહક પસંદ કરવા અહીં દબાવો
+listLabel	List	લિસ્ટ
+custList	{list} list	{list} લિસ્ટ
+discPctShort	{p}% off	{p}% ઓછા
+discAmtShort	₹{a} off per box	બોક્સ દીઠ ₹{a} ઓછા
+noDisc	No discount	ડિસ્કાઉન્ટ નથી
+upPctShort	{p}% more	{p}% વધારે
+upAmtShort	₹{a} more per box	બોક્સ દીઠ ₹{a} વધારે
+spCount	{n} special rates	{n} ખાસ ભાવ
+spCountOne	1 special rate	1 ખાસ ભાવ
+searchPh	Size, e.g. 6x25	સાઇઝ, જેમ કે 6x25
+searchLabel	Search by size	સાઇઝથી શોધો
+searchClear	Clear search	શોધ હટાવો
+colSize	Size	સાઇઝ
+colPcs	Pcs	નંગ
+colRate	Rate	ભાવ
+perBoxUnit	₹ per box	બોક્સ દીઠ ₹
+noMatch	No size matches “{q}”.	“{q}” જેવી કોઈ સાઇઝ નથી.
+noProducts	No products yet. Add sizes in Settings → Edit prices and sizes.	હજી કોઈ પ્રોડક્ટ નથી. સેટિંગ્સ → ભાવ અને સાઇઝ બદલો માં સાઇઝ ઉમેરો.
+listAsOf	{list} list prices as of {d}. Rates are ₹ per box.	{list} લિસ્ટના ભાવ {d} મુજબ. ભાવ બોક્સ દીઠ ₹ માં છે.
+specialLegend	Gold dot: special rate for this customer.	સોનેરી ટપકું: આ ગ્રાહકનો ખાસ ભાવ.
+recent	Recent	હમણાંના
+allCustomers	All customers	બધા ગ્રાહકો
+pickCustomer	Pick a customer	ગ્રાહક પસંદ કરો
+searchCustPh	Search name, phone or city	નામ, ફોન કે શહેર શોધો
+noCustMatch	No customer matches “{q}”.	“{q}” નામનો કોઈ ગ્રાહક નથી.
+noCustomersYet	No customers yet. Add your first customer with their discount, and their rate shows on every size.	હજી કોઈ ગ્રાહક નથી. ગ્રાહકને તેના ડિસ્કાઉન્ટ સાથે ઉમેરો, પછી દરેક સાઇઝ પર તેનો ભાવ દેખાશે.
+addCustomer	Add customer	ગ્રાહક ઉમેરો
+example	Example	ઉદાહરણ
+useListPrice	Show list prices (no customer)	લિસ્ટ ભાવ બતાવો (ગ્રાહક વગર)
+# Rate of one item
+ratePerBox	per box	બોક્સ દીઠ
+pcsPerBox	{n} pcs per box	બોક્સમાં {n} નંગ
+kgPerBox	{kg} kg per box	બોક્સ દીઠ {kg} કિલો
+perKg	≈ {r} per kg	≈ કિલો દીઠ {r}
+withGst	With {g}% GST: {r}	{g}% GST સાથે: {r}
+basisListNocust	{list} list price.	{list} લિસ્ટનો ભાવ.
+basisListNodisc	{list} list price. No discount for this customer.	{list} લિસ્ટનો ભાવ. આ ગ્રાહકને ડિસ્કાઉન્ટ નથી.
+basisPct	{list} list {lp} − {p}% = {raw}	{list} લિસ્ટ {lp} − {p}% = {raw}
+basisPctRound	{list} list {lp} − {p}% = {raw}, rounded to {r}	{list} લિસ્ટ {lp} − {p}% = {raw}, રાઉન્ડ કરીને {r}
+basisAmt	{list} list {lp} − {a} = {r}	{list} લિસ્ટ {lp} − {a} = {r}
+basisPctUp	{list} list {lp} + {p}% = {raw}	{list} લિસ્ટ {lp} + {p}% = {raw}
+basisPctUpRound	{list} list {lp} + {p}% = {raw}, rounded to {r}	{list} લિસ્ટ {lp} + {p}% = {raw}, રાઉન્ડ કરીને {r}
+basisAmtUp	{list} list {lp} + {a} = {r}	{list} લિસ્ટ {lp} + {a} = {r}
+fbNote	There is no {list} price for this item, so the {base} price is used.	આ આઇટમનો {list} ભાવ નથી, એટલે {base} નો ભાવ લીધો છે.
+basisSpecial	Special rate. The {list} list price is {lp}.	ખાસ ભાવ. {list} લિસ્ટનો ભાવ {lp} છે.
+basisSpecialNolist	Special rate.	ખાસ ભાવ.
+noPrice	No price is set for this item in the {list} list yet.	{list} લિસ્ટમાં આ આઇટમનો ભાવ હજી નક્કી નથી.
+copyRate	Copy rate	ભાવ કૉપી કરો
+whatsapp	WhatsApp	WhatsApp
+spTitle	Special rate for {c}	{c} માટે ખાસ ભાવ
+spNoteDisc	Replaces their {d} on this item only, in the {list} list.	{list} લિસ્ટમાં ફક્ત આ આઇટમ પર તેમના {d} ની જગ્યાએ આ ભાવ લાગશે.
+spNoteNodisc	Fixes their price for this item only, in the {list} list.	{list} લિસ્ટમાં ફક્ત આ આઇટમ માટે તેમનો ભાવ નક્કી કરે છે.
+spPh	e.g. 180	જેમ કે 180
+spAria	Special rate in rupees	ખાસ ભાવ રૂપિયામાં
+everyRate	Every customer's rate	દરેક ગ્રાહકનો ભાવ
+changeListPrice	Change list price	લિસ્ટ ભાવ બદલો
+listPriceIn	List price in the {list} list (₹ per box)	{list} લિસ્ટમાં લિસ્ટ ભાવ (બોક્સ દીઠ ₹)
+tCopied	Copied	કૉપી થઈ ગયું
+tCopyFail	Couldn't copy. Select the text and copy it.	કૉપી ન થયું. લખાણ પસંદ કરીને કૉપી કરો.
+tSpSaved	Special rate saved	ખાસ ભાવ સચવાઈ ગયો
+tSpRemoved	Special rate removed	ખાસ ભાવ હટાવ્યો
+tPriceSaved	List price saved	લિસ્ટ ભાવ સચવાઈ ગયો
+tBadNumber	Type a number, like 180.	આંકડો લખો, જેમ કે 180.
+msgPerBox	{r} per box ({n} pcs)	બોક્સ દીઠ {r} ({n} નંગ)
+msgAsOf	Rates as of {d}	{d} મુજબના ભાવ
+msgGst	+ {g}% GST	+ {g}% GST અલગ
+# Customers
+custTitleNew	New customer	નવો ગ્રાહક
+custTitleEdit	Edit customer	ગ્રાહકની વિગત બદલો
+fName	Name	નામ
+fNamePh	e.g. Patel Hardware	જેમ કે Patel Hardware
+fPhone	WhatsApp number	WhatsApp નંબર
+fPhonePh	10-digit mobile	10 આંકડાનો મોબાઇલ નંબર
+fNote	City or note	શહેર કે નોંધ
+fNotePh	Optional	જરૂરી નથી
+fList	List	લિસ્ટ
+fDisc	Discount or margin	ડિસ્કાઉન્ટ કે નફો
+dirDown	Discount	ડિસ્કાઉન્ટ
+dirUp	Margin	નફો
+fDiscUnit	Percent or rupees	ટકા કે રૂપિયા
+unitAmt	₹ per box	બોક્સ દીઠ ₹
+upPctPh	e.g. 10	જેમ કે 10
+upHelpPct	10 means 10% is added to every price. Leave empty for no margin.	10 એટલે દરેક ભાવમાં 10% ઉમેરાશે. નફો ન રાખવો હોય તો ખાલી રાખો.
+upHelpAmt	This many rupees are added to every box. Leave empty for no margin.	દરેક બોક્સ પર આટલા રૂપિયા ઉમેરાશે. નફો ન રાખવો હોય તો ખાલી રાખો.
+upBad	Type a number, like 10.	આંકડો લખો, જેમ કે 10.
+upBadAmt	Type the rupees to add per box, like 10.	બોક્સ દીઠ કેટલા રૂપિયા ઉમેરવા, તે લખો, જેમ કે 10.
+discPctPh	e.g. 5 or 5+2	જેમ કે 5 કે 5+2
+discAmtPh	e.g. 10	જેમ કે 10
+discHelpPct	5 means 5% off. 5+2 means 5% off, then 2% off that. Leave empty for no discount.	5 એટલે 5% ઓછા. 5+2 એટલે પહેલા 5% ઓછા, પછી તેના પર બીજા 2% ઓછા. ડિસ્કાઉન્ટ ન હોય તો ખાલી રાખો.
+discHelpAmt	This many rupees come off every box. Leave empty for no discount.	દરેક બોક્સ પર આટલા રૂપિયા ઓછા થશે. ડિસ્કાઉન્ટ ન હોય તો ખાલી રાખો.
+discExample	Example: {item} {from} → {to}	ઉદાહરણ: {item} {from} → {to}
+discBad	Type a number like 5 or 5+2, each under 100.	5 કે 5+2 જેવો આંકડો લખો, દરેક 100 થી ઓછો.
+discBadAmt	Type the rupees off per box, like 10.	બોક્સ દીઠ કેટલા રૂપિયા ઓછા, તે લખો, જેમ કે 10.
+nameNeeded	Type the customer name.	ગ્રાહકનું નામ લખો.
+spSection	Special rates	ખાસ ભાવ
+spNone	None yet. A special rate fixes this customer's price for one item.	હજી કોઈ નથી. ખાસ ભાવથી આ ગ્રાહક માટે એક આઇટમનો ભાવ નક્કી થાય છે.
+spAdd	Add special rate	ખાસ ભાવ ઉમેરો
+fItem	Category	કેટેગરી
+fSize	Size	સાઇઝ
+fFinish	Type	પ્રકાર
+fRate	Rate (₹ per box)	ભાવ (બોક્સ દીઠ ₹)
+spPickSize	Pick a size first.	પહેલા સાઇઝ પસંદ કરો.
+seeRates	See their rates	તેમના ભાવ જુઓ
+makeList	Price list for them	તેમના માટે ભાવ પત્રક
+deleteCustomer	Delete customer	ગ્રાહક કાઢી નાખો
+confirmDeleteCust	Delete {c}? Their discount and special rates are deleted too.	{c} ને કાઢી નાખવા છે? તેમનું ડિસ્કાઉન્ટ અને ખાસ ભાવ પણ નીકળી જશે.
+tCustSaved	Customer saved	ગ્રાહક સચવાઈ ગયા
+tCustDeleted	Customer deleted	ગ્રાહક કાઢી નાખ્યા
+examplesNote	The two example customers show how discounts work. Remove them once your own customers are in.	બે ઉદાહરણ ગ્રાહકો ડિસ્કાઉન્ટ કેવી રીતે ચાલે છે તે બતાવે છે. તમારા ગ્રાહકો ઉમેર્યા પછી તેમને હટાવી દો.
+removeExamples	Remove examples	ઉદાહરણ હટાવો
+tExamplesRemoved	Examples removed	ઉદાહરણ હટાવ્યા
+custCount	{n} customers	{n} ગ્રાહકો
+custCountOne	1 customer	1 ગ્રાહક
+# Price list screen
+shareFor	For	કોના માટે
+shareInclude	What to include	શું મૂકવું છે
+incAll	Everything	બધું
+incPick	Choose	પસંદ કરો
+finishes	Types	પ્રકાર
+sizes	Sizes	સાઇઝ
+selectAll	All	બધી
+selectNone	None	એક પણ નહીં
+shareFormat	Send as	કેવી રીતે મોકલવું
+fmtPdf	PDF	PDF
+fmtImage	Image	ફોટો
+fmtText	Message	મેસેજ
+shareLang	Language of the price list	ભાવ પત્રકની ભાષા
+optName	Show the customer's name	ગ્રાહકનું નામ બતાવો
+makePdf	Make PDF	PDF બનાવો
+makeImage	Make image	ફોટો બનાવો
+fileReady	Ready · {size}	તૈયાર · {size}
+shareFile	Share	મોકલો
+saveFile	Save to phone	ફોનમાં સાચવો
+copyText	Copy message	મેસેજ કૉપી કરો
+pageCount	{n} pages	{n} પેજ
+pageCountOne	1 page	1 પેજ
+nothingSelected	Pick at least one size and type.	ઓછામાં ઓછી એક સાઇઝ અને પ્રકાર પસંદ કરો.
+preview	Preview	ઝલક
+tDownloaded	Saved to Downloads	Downloads માં સચવાઈ ગયું
+tSavedFile	File saved	ફાઇલ સચવાઈ ગઈ
+tSaveFail	Couldn't save the file. Try again.	ફાઇલ સચવાઈ નથી. ફરી પ્રયત્ન કરો.
+making	Making…	બની રહ્યું છે…
+tMakeFail	Couldn't make the file. Try again.	ફાઇલ બની નથી. ફરી પ્રયત્ન કરો.
+tShareFail	Couldn't share. Try again.	મોકલી ન શકાયું. ફરી પ્રયત્ન કરો.
+tNoWhatsapp	Couldn't open WhatsApp.	WhatsApp ખૂલ્યું નહીં.
+# Settings
+sLang	Language	ભાષા
+sPrices	Prices	ભાવ
+sListDate	Price list date	ભાવ પત્રકની તારીખ
+editPrices	Edit prices and sizes	ભાવ અને સાઇઝ બદલો
+sLists	Lists	લિસ્ટ
+sListName	Name	નામ
+sGst	GST on top (%)	ઉપરથી GST (%)
+sGstHelp	Leave 0 if the rates already include GST. Above 0, each rate also shows the amount with GST, and price lists say GST is extra.	ભાવમાં GST આવી જતો હોય તો 0 રાખો. 0 થી વધુ રાખો તો દરેક ભાવ સાથે GST વાળી રકમ પણ દેખાશે, અને ભાવ પત્રકમાં GST અલગ લખાશે.
+sRounding	Round customer rates to	ગ્રાહકના ભાવ રાઉન્ડ કરો
+sBusiness	On messages and price lists	મેસેજ અને ભાવ પત્રક પર
+sBizName	Business name	ધંધાનું નામ
+sContact	Contact line	સંપર્ક માહિતી
+sContactPh	e.g. 98250 00000 · Rajkot	જેમ કે 98250 00000 · રાજકોટ
+sFooter	Note at the bottom of price lists	ભાવ પત્રકની નીચે લખાતી નોંધ
+sFooterPh	e.g. Rates may change without notice	જેમ કે ભાવ સૂચના વગર બદલાઈ શકે છે
+sBackup	Backup	બેકઅપ
+backupNote	Customers and rates are kept only on this phone. Save a backup now and then, for example to Google Drive or a WhatsApp chat with yourself, so you can bring them back on a new phone.	ગ્રાહકો અને ભાવ ફક્ત આ ફોનમાં સચવાય છે. સમયાંતરે બેકઅપ સાચવો, જેમ કે Google Drive માં કે તમારી પોતાની WhatsApp ચેટમાં, જેથી નવા ફોનમાં પાછા લાવી શકો.
+lastBackup	Last backup: {d}	છેલ્લું બેકઅપ: {d}
+noBackup	No backup saved yet.	હજી કોઈ બેકઅપ સાચવ્યું નથી.
+backupDue	You have changes since your last backup.	છેલ્લા બેકઅપ પછી ફેરફાર થયા છે.
+backupShare	Share backup	બેકઅપ મોકલો
+backupSave	Save backup	બેકઅપ સાચવો
+backupRestore	Restore from backup	બેકઅપમાંથી પાછું લાવો
+restoreConfirm	Replace everything on this phone with the backup from {d}? It has {c} customers and {p} sizes.	આ ફોનનું બધું {d} ના બેકઅપથી બદલવું છે? તેમાં {c} ગ્રાહકો અને {p} સાઇઝ છે.
+restoreGo	Replace with backup	બેકઅપથી બદલો
+tRestored	Backup restored	બેકઅપ પાછું આવી ગયું
+tRestoreBad	That file isn't a Force Fastener backup.	આ ફાઇલ Force Fastener નું બેકઅપ નથી.
+sHow	How a customer's rate is worked out	ગ્રાહકનો ભાવ કેવી રીતે નક્કી થાય છે
+how1	It starts from the price in their list (Regular or Bill). If an item has no Bill price, the Regular price is used.	શરૂઆત તેમના લિસ્ટ (Regular કે Bill) ના ભાવથી થાય છે. કોઈ આઇટમનો Bill ભાવ ન હોય તો Regular ભાવ લેવાય છે.
+how2	A % discount comes off that price. 5+2 means 5% off, then another 2% off that.	% ડિસ્કાઉન્ટ તે ભાવમાંથી ઓછું થાય છે. 5+2 એટલે પહેલા 5% ઓછા, પછી તેના પર બીજા 2% ઓછા.
+how3	A ₹ discount takes that many rupees off every box.	₹ ડિસ્કાઉન્ટમાં દરેક બોક્સ પર તેટલા રૂપિયા ઓછા થાય છે.
+how4	A special rate replaces the discount for that one item.	ખાસ ભાવ હોય તો તે આઇટમ પર ડિસ્કાઉન્ટને બદલે ખાસ ભાવ લાગે છે.
+how5	The result is rounded the way you set above.	છેલ્લે ઉપર નક્કી કર્યા મુજબ ભાવ રાઉન્ડ થાય છે.
+how6	A margin adds a % or ₹ per box on top of the list price instead.	નફો હોય તો લિસ્ટ ભાવ ઉપર % કે બોક્સ દીઠ ₹ ઉમેરાય છે.
+sAbout	Force Fastener Rate Book · version {v}	Force Fastener Rate Book · વર્ઝન {v}
+tSettingsSaved	Saved	સચવાઈ ગયું
+errSave	Couldn't save on this phone. Try again.	આ ફોનમાં સચવાયું નથી. ફરી પ્રયત્ન કરો.
+fromOldApp	Moving from the old app? In the old app tap Settings → Save backup, then tap Restore from backup here.	જૂની એપમાંથી આવો છો? જૂની એપમાં સેટિંગ્સ → બેકઅપ સાચવો દબાવો, પછી અહીં બેકઅપમાંથી પાછું લાવો દબાવો.
+# Editing prices and sizes
+peTitle	Edit prices and sizes	ભાવ અને સાઇઝ બદલો
+peList	List	લિસ્ટ
+peAddSize	Add size	સાઇઝ ઉમેરો
+peBulk	Change many at once	એકસાથે ઘણા ભાવ બદલો
+peChanges	{n} changes	{n} ફેરફાર
+peChangesOne	1 change	1 ફેરફાર
+peNoChanges	No changes yet	હજી કોઈ ફેરફાર નથી
+peDiscard	Discard	ફેરફાર રદ કરો
+peSave	Save prices	ભાવ સાચવો
+peDateToday	Set price list date to today ({d})	ભાવ પત્રકની તારીખ આજની કરો ({d})
+peEditCat	Edit category	કેટેગરી બદલો
+peNewCat	New category	નવી કેટેગરી
+peHint	Tap a size to change its pieces or weight, or to delete it.	નંગ કે વજન બદલવા, અથવા સાઇઝ કાઢવા માટે સાઇઝ પર દબાવો.
+peFbHelp	Empty boxes in the {list} list use the {base} price, shown in grey.	{list} લિસ્ટના ખાલી ખાનામાં {base} નો ભાવ લાગે છે, જે આછા રંગમાં દેખાય છે.
+discardConfirm	Discard your price changes?	ભાવના ફેરફાર રદ કરવા છે?
+keepEditing	Keep editing	ફેરફાર ચાલુ રાખો
+tPricesSaved	Prices saved	ભાવ સચવાઈ ગયા
+sizeTitleNew	Add size	સાઇઝ ઉમેરો
+sizeTitleEdit	Edit {s}	{s} બદલો
+fSizePh	e.g. 6x25	જેમ કે 6x25
+fPcs	Pieces per box	બોક્સમાં નંગ
+fKg	Weight per box (kg)	બોક્સનું વજન (કિલો)
+fKgHelp	Optional. Used for "₹ per kg" price changes and the per-kg rate.	જરૂરી નથી. "કિલો દીઠ ₹" થી ભાવ બદલવા અને કિલો દીઠ ભાવ બતાવવા વપરાય છે.
+deleteSize	Delete this size	આ સાઇઝ કાઢી નાખો
+confirmDeleteSize	Delete {s} from {c}? Its prices are deleted too.	{c} માંથી {s} કાઢી નાખવી છે? તેના ભાવ પણ નીકળી જશે.
+sizeNeeded	Type the size, like 6x25.	સાઇઝ લખો, જેમ કે 6x25.
+sizeExists	{s} is already in this category.	{s} આ કેટેગરીમાં પહેલેથી છે.
+catTitleEdit	Edit category	કેટેગરી બદલો
+catTitleNew	New category	નવી કેટેગરી
+fCatName	Name	નામ
+fFinishList	Types (columns)	પ્રકાર (કૉલમ)
+addFinish	Add type	પ્રકાર ઉમેરો
+newFinish	New type	નવો પ્રકાર
+deleteCat	Delete this category	આ કેટેગરી કાઢી નાખો
+confirmDeleteCat	Delete {c} with all its sizes and prices?	{c} તેની બધી સાઇઝ અને ભાવ સાથે કાઢી નાખવી છે?
+catNeedsFinish	A category needs at least one type.	કેટેગરીમાં ઓછામાં ઓછો એક પ્રકાર જોઈએ.
+fFinishesPh	e.g. Nickel, Black or CSK, PAN	જેમ કે Nickel, Black કે CSK, PAN
+fFinishesHelp	Separate types with commas. Leave empty for a single rate.	પ્રકારને અલ્પવિરામ (,) થી અલગ કરો. એક જ ભાવ હોય તો ખાલી રાખો.
+catNameNeeded	Type a name.	નામ લખો.
+bulkTitle	Change many prices	એકસાથે ઘણા ભાવ બદલો
+bulkLists	Lists	લિસ્ટ
+bulkFinishes	Types	પ્રકાર
+bulkBy	Change by	કેવી રીતે બદલવું
+byRs	₹ per box	બોક્સ દીઠ ₹
+byPct	%	%
+byKg	₹ per kg	કિલો દીઠ ₹
+bulkAmount	Amount	રકમ
+bulkAmountHelp	Use a minus sign to lower prices, like -5. New prices are rounded to ₹1.	ભાવ ઘટાડવા માટે માઇનસ લખો, જેમ કે -5. નવા ભાવ ₹1 માં રાઉન્ડ થશે.
+bulkPreview	{n} prices change. For example {ex}.	{n} ભાવ બદલાશે. જેમ કે {ex}.
+bulkPreviewOne	1 price changes: {ex}.	1 ભાવ બદલાશે: {ex}.
+bulkNone	Type an amount to see the change.	ફેરફાર જોવા માટે રકમ લખો.
+bulkKgMissing	{n} sizes have no weight, so they stay as they are.	{n} સાઇઝનું વજન લખેલું નથી, એટલે તે જેમ છે તેમ રહેશે.
+tBulkApplied	Changed. Check the prices, then tap Save prices.	બદલાઈ ગયું. ભાવ ચકાસો, પછી ભાવ સાચવો દબાવો.
+# Price list pages and messages (also in the language picked for the price list)
+plPriceList	PRICE LIST	ભાવ પત્રક
+plPreparedFor	PREPARED FOR	આ ગ્રાહક માટે
+plRatesIn	Rates in ₹ per box	ભાવ બોક્સ દીઠ ₹ માં
+plGst	GST {g}% extra	GST {g}% અલગ
+plContd	contd.	ચાલુ
+plPage	Page {i} of {n}	પેજ {i} / {n}
+plListRates	{list} rates	{list} ભાવ
+plSize	SIZE	સાઇઝ
+plPcs	PCS	નંગ
+plRate	RATE	ભાવ
+msgTitle	Price list	ભાવ પત્રક
+msgFor	For {c}	{c} માટે
+msgUnit	Rates in ₹ per box	ભાવ બોક્સ દીઠ ₹ માં
+msgPcs	{n} pcs	{n} નંગ

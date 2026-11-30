@@ -1,0 +1,1447 @@
+{
+  "@@locale": "en",
+  "tabRates": "Rates",
+  "@tabRates": {
+    "description": "General"
+  },
+  "tabCustomers": "Customers",
+  "@tabCustomers": {
+    "description": "General"
+  },
+  "tabShare": "Price list",
+  "@tabShare": {
+    "description": "General"
+  },
+  "tabSettings": "Settings",
+  "@tabSettings": {
+    "description": "General"
+  },
+  "updBanner": "Prices are updated from your new price list ({d}): {cats}.",
+  "@updBanner": {
+    "description": "General",
+    "placeholders": {
+      "d": {
+        "type": "String"
+      },
+      "cats": {
+        "type": "String"
+      }
+    }
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "General"
+  },
+  "close": "Close",
+  "@close": {
+    "description": "General"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "General"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "General"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "General"
+  },
+  "remove": "Remove",
+  "@remove": {
+    "description": "General"
+  },
+  "add": "Add",
+  "@add": {
+    "description": "General"
+  },
+  "update": "Update",
+  "@update": {
+    "description": "General"
+  },
+  "done": "Done",
+  "@done": {
+    "description": "General"
+  },
+  "apply": "Apply",
+  "@apply": {
+    "description": "General"
+  },
+  "all": "All",
+  "@all": {
+    "description": "General"
+  },
+  "ratesFor": "Rates for",
+  "@ratesFor": {
+    "description": "Rates screen"
+  },
+  "listPriceName": "List price",
+  "@listPriceName": {
+    "description": "Rates screen"
+  },
+  "listPriceSub": "Tap to pick a customer",
+  "@listPriceSub": {
+    "description": "Rates screen"
+  },
+  "listLabel": "List",
+  "@listLabel": {
+    "description": "Rates screen"
+  },
+  "custList": "{list} list",
+  "@custList": {
+    "description": "Rates screen",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "discPctShort": "{p}% off",
+  "@discPctShort": {
+    "description": "Rates screen",
+    "placeholders": {
+      "p": {
+        "type": "String"
+      }
+    }
+  },
+  "discAmtShort": "₹{a} off per box",
+  "@discAmtShort": {
+    "description": "Rates screen",
+    "placeholders": {
+      "a": {
+        "type": "String"
+      }
+    }
+  },
+  "noDisc": "No discount",
+  "@noDisc": {
+    "description": "Rates screen"
+  },
+  "upPctShort": "{p}% more",
+  "@upPctShort": {
+    "description": "Rates screen",
+    "placeholders": {
+      "p": {
+        "type": "String"
+      }
+    }
+  },
+  "upAmtShort": "₹{a} more per box",
+  "@upAmtShort": {
+    "description": "Rates screen",
+    "placeholders": {
+      "a": {
+        "type": "String"
+      }
+    }
+  },
+  "spCount": "{n} special rates",
+  "@spCount": {
+    "description": "Rates screen",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "spCountOne": "1 special rate",
+  "@spCountOne": {
+    "description": "Rates screen"
+  },
+  "searchPh": "Size, e.g. 6x25",
+  "@searchPh": {
+    "description": "Rates screen"
+  },
+  "searchLabel": "Search by size",
+  "@searchLabel": {
+    "description": "Rates screen"
+  },
+  "searchClear": "Clear search",
+  "@searchClear": {
+    "description": "Rates screen"
+  },
+  "colSize": "Size",
+  "@colSize": {
+    "description": "Rates screen"
+  },
+  "colPcs": "Pcs",
+  "@colPcs": {
+    "description": "Rates screen"
+  },
+  "colRate": "Rate",
+  "@colRate": {
+    "description": "Rates screen"
+  },
+  "perBoxUnit": "₹ per box",
+  "@perBoxUnit": {
+    "description": "Rates screen"
+  },
+  "noMatch": "No size matches “{q}”.",
+  "@noMatch": {
+    "description": "Rates screen",
+    "placeholders": {
+      "q": {
+        "type": "String"
+      }
+    }
+  },
+  "noProducts": "No products yet. Add sizes in Settings → Edit prices and sizes.",
+  "@noProducts": {
+    "description": "Rates screen"
+  },
+  "listAsOf": "{list} list prices as of {d}. Rates are ₹ per box.",
+  "@listAsOf": {
+    "description": "Rates screen",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "specialLegend": "Gold dot: special rate for this customer.",
+  "@specialLegend": {
+    "description": "Rates screen"
+  },
+  "recent": "Recent",
+  "@recent": {
+    "description": "Rates screen"
+  },
+  "allCustomers": "All customers",
+  "@allCustomers": {
+    "description": "Rates screen"
+  },
+  "pickCustomer": "Pick a customer",
+  "@pickCustomer": {
+    "description": "Rates screen"
+  },
+  "searchCustPh": "Search name, phone or city",
+  "@searchCustPh": {
+    "description": "Rates screen"
+  },
+  "noCustMatch": "No customer matches “{q}”.",
+  "@noCustMatch": {
+    "description": "Rates screen",
+    "placeholders": {
+      "q": {
+        "type": "String"
+      }
+    }
+  },
+  "noCustomersYet": "No customers yet. Add your first customer with their discount, and their rate shows on every size.",
+  "@noCustomersYet": {
+    "description": "Rates screen"
+  },
+  "addCustomer": "Add customer",
+  "@addCustomer": {
+    "description": "Rates screen"
+  },
+  "example": "Example",
+  "@example": {
+    "description": "Rates screen"
+  },
+  "useListPrice": "Show list prices (no customer)",
+  "@useListPrice": {
+    "description": "Rates screen"
+  },
+  "ratePerBox": "per box",
+  "@ratePerBox": {
+    "description": "Rate of one item"
+  },
+  "pcsPerBox": "{n} pcs per box",
+  "@pcsPerBox": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "kgPerBox": "{kg} kg per box",
+  "@kgPerBox": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "kg": {
+        "type": "String"
+      }
+    }
+  },
+  "perKg": "≈ {r} per kg",
+  "@perKg": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "r": {
+        "type": "String"
+      }
+    }
+  },
+  "withGst": "With {g}% GST: {r}",
+  "@withGst": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "g": {
+        "type": "String"
+      },
+      "r": {
+        "type": "String"
+      }
+    }
+  },
+  "basisListNocust": "{list} list price.",
+  "@basisListNocust": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "basisListNodisc": "{list} list price. No discount for this customer.",
+  "@basisListNodisc": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "basisPct": "{list} list {lp} − {p}% = {raw}",
+  "@basisPct": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "lp": {
+        "type": "String"
+      },
+      "p": {
+        "type": "String"
+      },
+      "raw": {
+        "type": "String"
+      }
+    }
+  },
+  "basisPctRound": "{list} list {lp} − {p}% = {raw}, rounded to {r}",
+  "@basisPctRound": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "lp": {
+        "type": "String"
+      },
+      "p": {
+        "type": "String"
+      },
+      "raw": {
+        "type": "String"
+      },
+      "r": {
+        "type": "String"
+      }
+    }
+  },
+  "basisAmt": "{list} list {lp} − {a} = {r}",
+  "@basisAmt": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "lp": {
+        "type": "String"
+      },
+      "a": {
+        "type": "String"
+      },
+      "r": {
+        "type": "String"
+      }
+    }
+  },
+  "basisPctUp": "{list} list {lp} + {p}% = {raw}",
+  "@basisPctUp": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "lp": {
+        "type": "String"
+      },
+      "p": {
+        "type": "String"
+      },
+      "raw": {
+        "type": "String"
+      }
+    }
+  },
+  "basisPctUpRound": "{list} list {lp} + {p}% = {raw}, rounded to {r}",
+  "@basisPctUpRound": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "lp": {
+        "type": "String"
+      },
+      "p": {
+        "type": "String"
+      },
+      "raw": {
+        "type": "String"
+      },
+      "r": {
+        "type": "String"
+      }
+    }
+  },
+  "basisAmtUp": "{list} list {lp} + {a} = {r}",
+  "@basisAmtUp": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "lp": {
+        "type": "String"
+      },
+      "a": {
+        "type": "String"
+      },
+      "r": {
+        "type": "String"
+      }
+    }
+  },
+  "fbNote": "There is no {list} price for this item, so the {base} price is used.",
+  "@fbNote": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "base": {
+        "type": "String"
+      }
+    }
+  },
+  "basisSpecial": "Special rate. The {list} list price is {lp}.",
+  "@basisSpecial": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "lp": {
+        "type": "String"
+      }
+    }
+  },
+  "basisSpecialNolist": "Special rate.",
+  "@basisSpecialNolist": {
+    "description": "Rate of one item"
+  },
+  "noPrice": "No price is set for this item in the {list} list yet.",
+  "@noPrice": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "copyRate": "Copy rate",
+  "@copyRate": {
+    "description": "Rate of one item"
+  },
+  "whatsapp": "WhatsApp",
+  "@whatsapp": {
+    "description": "Rate of one item"
+  },
+  "spTitle": "Special rate for {c}",
+  "@spTitle": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "spNoteDisc": "Replaces their {d} on this item only, in the {list} list.",
+  "@spNoteDisc": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "d": {
+        "type": "String"
+      },
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "spNoteNodisc": "Fixes their price for this item only, in the {list} list.",
+  "@spNoteNodisc": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "spPh": "e.g. 180",
+  "@spPh": {
+    "description": "Rate of one item"
+  },
+  "spAria": "Special rate in rupees",
+  "@spAria": {
+    "description": "Rate of one item"
+  },
+  "everyRate": "Every customer's rate",
+  "@everyRate": {
+    "description": "Rate of one item"
+  },
+  "changeListPrice": "Change list price",
+  "@changeListPrice": {
+    "description": "Rate of one item"
+  },
+  "listPriceIn": "List price in the {list} list (₹ per box)",
+  "@listPriceIn": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "tCopied": "Copied",
+  "@tCopied": {
+    "description": "Rate of one item"
+  },
+  "tCopyFail": "Couldn't copy. Select the text and copy it.",
+  "@tCopyFail": {
+    "description": "Rate of one item"
+  },
+  "tSpSaved": "Special rate saved",
+  "@tSpSaved": {
+    "description": "Rate of one item"
+  },
+  "tSpRemoved": "Special rate removed",
+  "@tSpRemoved": {
+    "description": "Rate of one item"
+  },
+  "tPriceSaved": "List price saved",
+  "@tPriceSaved": {
+    "description": "Rate of one item"
+  },
+  "tBadNumber": "Type a number, like 180.",
+  "@tBadNumber": {
+    "description": "Rate of one item"
+  },
+  "msgPerBox": "{r} per box ({n} pcs)",
+  "@msgPerBox": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "r": {
+        "type": "String"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "msgAsOf": "Rates as of {d}",
+  "@msgAsOf": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "msgGst": "+ {g}% GST",
+  "@msgGst": {
+    "description": "Rate of one item",
+    "placeholders": {
+      "g": {
+        "type": "String"
+      }
+    }
+  },
+  "custTitleNew": "New customer",
+  "@custTitleNew": {
+    "description": "Customers"
+  },
+  "custTitleEdit": "Edit customer",
+  "@custTitleEdit": {
+    "description": "Customers"
+  },
+  "fName": "Name",
+  "@fName": {
+    "description": "Customers"
+  },
+  "fNamePh": "e.g. Patel Hardware",
+  "@fNamePh": {
+    "description": "Customers"
+  },
+  "fPhone": "WhatsApp number",
+  "@fPhone": {
+    "description": "Customers"
+  },
+  "fPhonePh": "10-digit mobile",
+  "@fPhonePh": {
+    "description": "Customers"
+  },
+  "fNote": "City or note",
+  "@fNote": {
+    "description": "Customers"
+  },
+  "fNotePh": "Optional",
+  "@fNotePh": {
+    "description": "Customers"
+  },
+  "fList": "List",
+  "@fList": {
+    "description": "Customers"
+  },
+  "fDisc": "Discount or margin",
+  "@fDisc": {
+    "description": "Customers"
+  },
+  "dirDown": "Discount",
+  "@dirDown": {
+    "description": "Customers"
+  },
+  "dirUp": "Margin",
+  "@dirUp": {
+    "description": "Customers"
+  },
+  "fDiscUnit": "Percent or rupees",
+  "@fDiscUnit": {
+    "description": "Customers"
+  },
+  "unitAmt": "₹ per box",
+  "@unitAmt": {
+    "description": "Customers"
+  },
+  "upPctPh": "e.g. 10",
+  "@upPctPh": {
+    "description": "Customers"
+  },
+  "upHelpPct": "10 means 10% is added to every price. Leave empty for no margin.",
+  "@upHelpPct": {
+    "description": "Customers"
+  },
+  "upHelpAmt": "This many rupees are added to every box. Leave empty for no margin.",
+  "@upHelpAmt": {
+    "description": "Customers"
+  },
+  "upBad": "Type a number, like 10.",
+  "@upBad": {
+    "description": "Customers"
+  },
+  "upBadAmt": "Type the rupees to add per box, like 10.",
+  "@upBadAmt": {
+    "description": "Customers"
+  },
+  "discPctPh": "e.g. 5 or 5+2",
+  "@discPctPh": {
+    "description": "Customers"
+  },
+  "discAmtPh": "e.g. 10",
+  "@discAmtPh": {
+    "description": "Customers"
+  },
+  "discHelpPct": "5 means 5% off. 5+2 means 5% off, then 2% off that. Leave empty for no discount.",
+  "@discHelpPct": {
+    "description": "Customers"
+  },
+  "discHelpAmt": "This many rupees come off every box. Leave empty for no discount.",
+  "@discHelpAmt": {
+    "description": "Customers"
+  },
+  "discExample": "Example: {item} {from} → {to}",
+  "@discExample": {
+    "description": "Customers",
+    "placeholders": {
+      "item": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "discBad": "Type a number like 5 or 5+2, each under 100.",
+  "@discBad": {
+    "description": "Customers"
+  },
+  "discBadAmt": "Type the rupees off per box, like 10.",
+  "@discBadAmt": {
+    "description": "Customers"
+  },
+  "nameNeeded": "Type the customer name.",
+  "@nameNeeded": {
+    "description": "Customers"
+  },
+  "spSection": "Special rates",
+  "@spSection": {
+    "description": "Customers"
+  },
+  "spNone": "None yet. A special rate fixes this customer's price for one item.",
+  "@spNone": {
+    "description": "Customers"
+  },
+  "spAdd": "Add special rate",
+  "@spAdd": {
+    "description": "Customers"
+  },
+  "fItem": "Category",
+  "@fItem": {
+    "description": "Customers"
+  },
+  "fSize": "Size",
+  "@fSize": {
+    "description": "Customers"
+  },
+  "fFinish": "Type",
+  "@fFinish": {
+    "description": "Customers"
+  },
+  "fRate": "Rate (₹ per box)",
+  "@fRate": {
+    "description": "Customers"
+  },
+  "spPickSize": "Pick a size first.",
+  "@spPickSize": {
+    "description": "Customers"
+  },
+  "seeRates": "See their rates",
+  "@seeRates": {
+    "description": "Customers"
+  },
+  "makeList": "Price list for them",
+  "@makeList": {
+    "description": "Customers"
+  },
+  "deleteCustomer": "Delete customer",
+  "@deleteCustomer": {
+    "description": "Customers"
+  },
+  "confirmDeleteCust": "Delete {c}? Their discount and special rates are deleted too.",
+  "@confirmDeleteCust": {
+    "description": "Customers",
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "tCustSaved": "Customer saved",
+  "@tCustSaved": {
+    "description": "Customers"
+  },
+  "tCustDeleted": "Customer deleted",
+  "@tCustDeleted": {
+    "description": "Customers"
+  },
+  "examplesNote": "The two example customers show how discounts work. Remove them once your own customers are in.",
+  "@examplesNote": {
+    "description": "Customers"
+  },
+  "removeExamples": "Remove examples",
+  "@removeExamples": {
+    "description": "Customers"
+  },
+  "tExamplesRemoved": "Examples removed",
+  "@tExamplesRemoved": {
+    "description": "Customers"
+  },
+  "custCount": "{n} customers",
+  "@custCount": {
+    "description": "Customers",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "custCountOne": "1 customer",
+  "@custCountOne": {
+    "description": "Customers"
+  },
+  "shareFor": "For",
+  "@shareFor": {
+    "description": "Price list screen"
+  },
+  "shareInclude": "What to include",
+  "@shareInclude": {
+    "description": "Price list screen"
+  },
+  "incAll": "Everything",
+  "@incAll": {
+    "description": "Price list screen"
+  },
+  "incPick": "Choose",
+  "@incPick": {
+    "description": "Price list screen"
+  },
+  "finishes": "Types",
+  "@finishes": {
+    "description": "Price list screen"
+  },
+  "sizes": "Sizes",
+  "@sizes": {
+    "description": "Price list screen"
+  },
+  "selectAll": "All",
+  "@selectAll": {
+    "description": "Price list screen"
+  },
+  "selectNone": "None",
+  "@selectNone": {
+    "description": "Price list screen"
+  },
+  "shareFormat": "Send as",
+  "@shareFormat": {
+    "description": "Price list screen"
+  },
+  "fmtPdf": "PDF",
+  "@fmtPdf": {
+    "description": "Price list screen"
+  },
+  "fmtImage": "Image",
+  "@fmtImage": {
+    "description": "Price list screen"
+  },
+  "fmtText": "Message",
+  "@fmtText": {
+    "description": "Price list screen"
+  },
+  "shareLang": "Language of the price list",
+  "@shareLang": {
+    "description": "Price list screen"
+  },
+  "optName": "Show the customer's name",
+  "@optName": {
+    "description": "Price list screen"
+  },
+  "makePdf": "Make PDF",
+  "@makePdf": {
+    "description": "Price list screen"
+  },
+  "makeImage": "Make image",
+  "@makeImage": {
+    "description": "Price list screen"
+  },
+  "fileReady": "Ready · {size}",
+  "@fileReady": {
+    "description": "Price list screen",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "shareFile": "Share",
+  "@shareFile": {
+    "description": "Price list screen"
+  },
+  "saveFile": "Save to phone",
+  "@saveFile": {
+    "description": "Price list screen"
+  },
+  "copyText": "Copy message",
+  "@copyText": {
+    "description": "Price list screen"
+  },
+  "pageCount": "{n} pages",
+  "@pageCount": {
+    "description": "Price list screen",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "pageCountOne": "1 page",
+  "@pageCountOne": {
+    "description": "Price list screen"
+  },
+  "nothingSelected": "Pick at least one size and type.",
+  "@nothingSelected": {
+    "description": "Price list screen"
+  },
+  "preview": "Preview",
+  "@preview": {
+    "description": "Price list screen"
+  },
+  "tDownloaded": "Saved to Downloads",
+  "@tDownloaded": {
+    "description": "Price list screen"
+  },
+  "tSavedFile": "File saved",
+  "@tSavedFile": {
+    "description": "Price list screen"
+  },
+  "tSaveFail": "Couldn't save the file. Try again.",
+  "@tSaveFail": {
+    "description": "Price list screen"
+  },
+  "making": "Making…",
+  "@making": {
+    "description": "Price list screen"
+  },
+  "tMakeFail": "Couldn't make the file. Try again.",
+  "@tMakeFail": {
+    "description": "Price list screen"
+  },
+  "tShareFail": "Couldn't share. Try again.",
+  "@tShareFail": {
+    "description": "Price list screen"
+  },
+  "tNoWhatsapp": "Couldn't open WhatsApp.",
+  "@tNoWhatsapp": {
+    "description": "Price list screen"
+  },
+  "sLang": "Language",
+  "@sLang": {
+    "description": "Settings"
+  },
+  "sPrices": "Prices",
+  "@sPrices": {
+    "description": "Settings"
+  },
+  "sListDate": "Price list date",
+  "@sListDate": {
+    "description": "Settings"
+  },
+  "editPrices": "Edit prices and sizes",
+  "@editPrices": {
+    "description": "Settings"
+  },
+  "sLists": "Lists",
+  "@sLists": {
+    "description": "Settings"
+  },
+  "sListName": "Name",
+  "@sListName": {
+    "description": "Settings"
+  },
+  "sGst": "GST on top (%)",
+  "@sGst": {
+    "description": "Settings"
+  },
+  "sGstHelp": "Leave 0 if the rates already include GST. Above 0, each rate also shows the amount with GST, and price lists say GST is extra.",
+  "@sGstHelp": {
+    "description": "Settings"
+  },
+  "sRounding": "Round customer rates to",
+  "@sRounding": {
+    "description": "Settings"
+  },
+  "sBusiness": "On messages and price lists",
+  "@sBusiness": {
+    "description": "Settings"
+  },
+  "sBizName": "Business name",
+  "@sBizName": {
+    "description": "Settings"
+  },
+  "sContact": "Contact line",
+  "@sContact": {
+    "description": "Settings"
+  },
+  "sContactPh": "e.g. 98250 00000 · Rajkot",
+  "@sContactPh": {
+    "description": "Settings"
+  },
+  "sFooter": "Note at the bottom of price lists",
+  "@sFooter": {
+    "description": "Settings"
+  },
+  "sFooterPh": "e.g. Rates may change without notice",
+  "@sFooterPh": {
+    "description": "Settings"
+  },
+  "sBackup": "Backup",
+  "@sBackup": {
+    "description": "Settings"
+  },
+  "backupNote": "Customers and rates are kept only on this phone. Save a backup now and then, for example to Google Drive or a WhatsApp chat with yourself, so you can bring them back on a new phone.",
+  "@backupNote": {
+    "description": "Settings"
+  },
+  "lastBackup": "Last backup: {d}",
+  "@lastBackup": {
+    "description": "Settings",
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "noBackup": "No backup saved yet.",
+  "@noBackup": {
+    "description": "Settings"
+  },
+  "backupDue": "You have changes since your last backup.",
+  "@backupDue": {
+    "description": "Settings"
+  },
+  "backupShare": "Share backup",
+  "@backupShare": {
+    "description": "Settings"
+  },
+  "backupSave": "Save backup",
+  "@backupSave": {
+    "description": "Settings"
+  },
+  "backupRestore": "Restore from backup",
+  "@backupRestore": {
+    "description": "Settings"
+  },
+  "restoreConfirm": "Replace everything on this phone with the backup from {d}? It has {c} customers and {p} sizes.",
+  "@restoreConfirm": {
+    "description": "Settings",
+    "placeholders": {
+      "d": {
+        "type": "String"
+      },
+      "c": {
+        "type": "String"
+      },
+      "p": {
+        "type": "String"
+      }
+    }
+  },
+  "restoreGo": "Replace with backup",
+  "@restoreGo": {
+    "description": "Settings"
+  },
+  "tRestored": "Backup restored",
+  "@tRestored": {
+    "description": "Settings"
+  },
+  "tRestoreBad": "That file isn't a Force Fastener backup.",
+  "@tRestoreBad": {
+    "description": "Settings"
+  },
+  "sHow": "How a customer's rate is worked out",
+  "@sHow": {
+    "description": "Settings"
+  },
+  "how1": "It starts from the price in their list (Regular or Bill). If an item has no Bill price, the Regular price is used.",
+  "@how1": {
+    "description": "Settings"
+  },
+  "how2": "A % discount comes off that price. 5+2 means 5% off, then another 2% off that.",
+  "@how2": {
+    "description": "Settings"
+  },
+  "how3": "A ₹ discount takes that many rupees off every box.",
+  "@how3": {
+    "description": "Settings"
+  },
+  "how4": "A special rate replaces the discount for that one item.",
+  "@how4": {
+    "description": "Settings"
+  },
+  "how5": "The result is rounded the way you set above.",
+  "@how5": {
+    "description": "Settings"
+  },
+  "how6": "A margin adds a % or ₹ per box on top of the list price instead.",
+  "@how6": {
+    "description": "Settings"
+  },
+  "sAbout": "Force Fastener Rate Book · version {v}",
+  "@sAbout": {
+    "description": "Settings",
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "tSettingsSaved": "Saved",
+  "@tSettingsSaved": {
+    "description": "Settings"
+  },
+  "errSave": "Couldn't save on this phone. Try again.",
+  "@errSave": {
+    "description": "Settings"
+  },
+  "fromOldApp": "Moving from the old app? In the old app tap Settings → Save backup, then tap Restore from backup here.",
+  "@fromOldApp": {
+    "description": "Settings"
+  },
+  "peTitle": "Edit prices and sizes",
+  "@peTitle": {
+    "description": "Editing prices and sizes"
+  },
+  "peList": "List",
+  "@peList": {
+    "description": "Editing prices and sizes"
+  },
+  "peAddSize": "Add size",
+  "@peAddSize": {
+    "description": "Editing prices and sizes"
+  },
+  "peBulk": "Change many at once",
+  "@peBulk": {
+    "description": "Editing prices and sizes"
+  },
+  "peChanges": "{n} changes",
+  "@peChanges": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "peChangesOne": "1 change",
+  "@peChangesOne": {
+    "description": "Editing prices and sizes"
+  },
+  "peNoChanges": "No changes yet",
+  "@peNoChanges": {
+    "description": "Editing prices and sizes"
+  },
+  "peDiscard": "Discard",
+  "@peDiscard": {
+    "description": "Editing prices and sizes"
+  },
+  "peSave": "Save prices",
+  "@peSave": {
+    "description": "Editing prices and sizes"
+  },
+  "peDateToday": "Set price list date to today ({d})",
+  "@peDateToday": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "peEditCat": "Edit category",
+  "@peEditCat": {
+    "description": "Editing prices and sizes"
+  },
+  "peNewCat": "New category",
+  "@peNewCat": {
+    "description": "Editing prices and sizes"
+  },
+  "peHint": "Tap a size to change its pieces or weight, or to delete it.",
+  "@peHint": {
+    "description": "Editing prices and sizes"
+  },
+  "peFbHelp": "Empty boxes in the {list} list use the {base} price, shown in grey.",
+  "@peFbHelp": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "base": {
+        "type": "String"
+      }
+    }
+  },
+  "discardConfirm": "Discard your price changes?",
+  "@discardConfirm": {
+    "description": "Editing prices and sizes"
+  },
+  "keepEditing": "Keep editing",
+  "@keepEditing": {
+    "description": "Editing prices and sizes"
+  },
+  "tPricesSaved": "Prices saved",
+  "@tPricesSaved": {
+    "description": "Editing prices and sizes"
+  },
+  "sizeTitleNew": "Add size",
+  "@sizeTitleNew": {
+    "description": "Editing prices and sizes"
+  },
+  "sizeTitleEdit": "Edit {s}",
+  "@sizeTitleEdit": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "fSizePh": "e.g. 6x25",
+  "@fSizePh": {
+    "description": "Editing prices and sizes"
+  },
+  "fPcs": "Pieces per box",
+  "@fPcs": {
+    "description": "Editing prices and sizes"
+  },
+  "fKg": "Weight per box (kg)",
+  "@fKg": {
+    "description": "Editing prices and sizes"
+  },
+  "fKgHelp": "Optional. Used for \"₹ per kg\" price changes and the per-kg rate.",
+  "@fKgHelp": {
+    "description": "Editing prices and sizes"
+  },
+  "deleteSize": "Delete this size",
+  "@deleteSize": {
+    "description": "Editing prices and sizes"
+  },
+  "confirmDeleteSize": "Delete {s} from {c}? Its prices are deleted too.",
+  "@confirmDeleteSize": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "s": {
+        "type": "String"
+      },
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "sizeNeeded": "Type the size, like 6x25.",
+  "@sizeNeeded": {
+    "description": "Editing prices and sizes"
+  },
+  "sizeExists": "{s} is already in this category.",
+  "@sizeExists": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "catTitleEdit": "Edit category",
+  "@catTitleEdit": {
+    "description": "Editing prices and sizes"
+  },
+  "catTitleNew": "New category",
+  "@catTitleNew": {
+    "description": "Editing prices and sizes"
+  },
+  "fCatName": "Name",
+  "@fCatName": {
+    "description": "Editing prices and sizes"
+  },
+  "fFinishList": "Types (columns)",
+  "@fFinishList": {
+    "description": "Editing prices and sizes"
+  },
+  "addFinish": "Add type",
+  "@addFinish": {
+    "description": "Editing prices and sizes"
+  },
+  "newFinish": "New type",
+  "@newFinish": {
+    "description": "Editing prices and sizes"
+  },
+  "deleteCat": "Delete this category",
+  "@deleteCat": {
+    "description": "Editing prices and sizes"
+  },
+  "confirmDeleteCat": "Delete {c} with all its sizes and prices?",
+  "@confirmDeleteCat": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "catNeedsFinish": "A category needs at least one type.",
+  "@catNeedsFinish": {
+    "description": "Editing prices and sizes"
+  },
+  "fFinishesPh": "e.g. Nickel, Black or CSK, PAN",
+  "@fFinishesPh": {
+    "description": "Editing prices and sizes"
+  },
+  "fFinishesHelp": "Separate types with commas. Leave empty for a single rate.",
+  "@fFinishesHelp": {
+    "description": "Editing prices and sizes"
+  },
+  "catNameNeeded": "Type a name.",
+  "@catNameNeeded": {
+    "description": "Editing prices and sizes"
+  },
+  "bulkTitle": "Change many prices",
+  "@bulkTitle": {
+    "description": "Editing prices and sizes"
+  },
+  "bulkLists": "Lists",
+  "@bulkLists": {
+    "description": "Editing prices and sizes"
+  },
+  "bulkFinishes": "Types",
+  "@bulkFinishes": {
+    "description": "Editing prices and sizes"
+  },
+  "bulkBy": "Change by",
+  "@bulkBy": {
+    "description": "Editing prices and sizes"
+  },
+  "byRs": "₹ per box",
+  "@byRs": {
+    "description": "Editing prices and sizes"
+  },
+  "byPct": "%",
+  "@byPct": {
+    "description": "Editing prices and sizes"
+  },
+  "byKg": "₹ per kg",
+  "@byKg": {
+    "description": "Editing prices and sizes"
+  },
+  "bulkAmount": "Amount",
+  "@bulkAmount": {
+    "description": "Editing prices and sizes"
+  },
+  "bulkAmountHelp": "Use a minus sign to lower prices, like -5. New prices are rounded to ₹1.",
+  "@bulkAmountHelp": {
+    "description": "Editing prices and sizes"
+  },
+  "bulkPreview": "{n} prices change. For example {ex}.",
+  "@bulkPreview": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "ex": {
+        "type": "String"
+      }
+    }
+  },
+  "bulkPreviewOne": "1 price changes: {ex}.",
+  "@bulkPreviewOne": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "ex": {
+        "type": "String"
+      }
+    }
+  },
+  "bulkNone": "Type an amount to see the change.",
+  "@bulkNone": {
+    "description": "Editing prices and sizes"
+  },
+  "bulkKgMissing": "{n} sizes have no weight, so they stay as they are.",
+  "@bulkKgMissing": {
+    "description": "Editing prices and sizes",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "tBulkApplied": "Changed. Check the prices, then tap Save prices.",
+  "@tBulkApplied": {
+    "description": "Editing prices and sizes"
+  },
+  "plPriceList": "PRICE LIST",
+  "@plPriceList": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "plPreparedFor": "PREPARED FOR",
+  "@plPreparedFor": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "plRatesIn": "Rates in ₹ per box",
+  "@plRatesIn": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "plGst": "GST {g}% extra",
+  "@plGst": {
+    "description": "Price list pages and messages (also in the language picked for the price list)",
+    "placeholders": {
+      "g": {
+        "type": "String"
+      }
+    }
+  },
+  "plContd": "contd.",
+  "@plContd": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "plPage": "Page {i} of {n}",
+  "@plPage": {
+    "description": "Price list pages and messages (also in the language picked for the price list)",
+    "placeholders": {
+      "i": {
+        "type": "String"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "plListRates": "{list} rates",
+  "@plListRates": {
+    "description": "Price list pages and messages (also in the language picked for the price list)",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "plSize": "SIZE",
+  "@plSize": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "plPcs": "PCS",
+  "@plPcs": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "plRate": "RATE",
+  "@plRate": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "msgTitle": "Price list",
+  "@msgTitle": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "msgFor": "For {c}",
+  "@msgFor": {
+    "description": "Price list pages and messages (also in the language picked for the price list)",
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
+  "msgUnit": "Rates in ₹ per box",
+  "@msgUnit": {
+    "description": "Price list pages and messages (also in the language picked for the price list)"
+  },
+  "msgPcs": "{n} pcs",
+  "@msgPcs": {
+    "description": "Price list pages and messages (also in the language picked for the price list)",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  }
+}
