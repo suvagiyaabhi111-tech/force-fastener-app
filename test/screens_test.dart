@@ -33,11 +33,16 @@ BuildContext homeContext(WidgetTester tester) => tester.element(find.byType(Home
 
 /// Scrolls the top sheet or screen to a text, then taps it.
 Future<void> tapText(WidgetTester tester, String text) async {
-  final finder = find.textContaining(text).first;
+  final finder = find.textContaining(text);
   // The page itself scrolls down; text boxes have sideways scrollers of their own.
   final page = find.byWidgetPredicate((w) => w is Scrollable && w.axisDirection == AxisDirection.down).last;
-  await tester.scrollUntilVisible(finder, 200, scrollable: page);
-  await tester.tap(finder);
+  for (var i = 0; i < 50 && finder.evaluate().isEmpty; i++) {
+    await tester.drag(page, const Offset(0, -200));
+    await tester.pump();
+  }
+  await tester.ensureVisible(finder.first);
+  await tester.pumpAndSettle();
+  await tester.tap(finder.first);
   await tester.pumpAndSettle();
 }
 
