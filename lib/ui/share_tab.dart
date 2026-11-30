@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../logic/format.dart';
 import '../logic/labels.dart';
+import '../logic/rates.dart';
 import '../platform/device.dart';
 import '../pricelist/export.dart';
 import '../pricelist/layout.dart';

@@ -364,7 +364,7 @@ class _PriceEditorState extends State<PriceEditor> {
       for (final v in cat.variants) {
         final key = 'price|$_listId|${p.id}|${v.id}';
         final value = p.price[_listId]?[v.id];
-        final fallback = value == null && _listId != baseId ? p.price[baseId]?[v.id] : null;
+        final fallback = value == null && _listId != baseId ? (p.price[baseId] ?? const <String, int>{})[v.id] : null;
         cells.add(
           Expanded(
             child: AppInput(
