@@ -64,7 +64,6 @@ class _PriceEditorState extends State<PriceEditor> {
     return null;
   }
 
-
   /// Boxes are made again from the draft after sizes, types or many prices change.
   void _refreshBoxes() {
     _retired.addAll(_ctl.values);
